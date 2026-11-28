@@ -1,0 +1,67 @@
+{
+  "id": "20261128-183318-1125a21576981335",
+  "status": "ready_for_production",
+  "created_at": "2026-11-28T18:33:18.592149+00:00",
+  "published_at": "2026-11-27T20:40:06+00:00",
+  "language": "pt-BR",
+  "score": 80,
+  "format": "WHY",
+  "category": "ciencia",
+  "topic": "Is AI‑assisted thinking devaluing business degrees?",
+  "title": "Is AI‑assisted thinking devaluing business degrees?",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre Is AI‑assisted thinking devaluing business degrees??",
+  "angle": "Curiosidade e impacto de Is AI‑assisted thinking devaluing business degrees?",
+  "summary": "As AI models improve, high-quality knowledge is becoming easier to access. A degree therefore has to certify something more durable than the ability to retrieve knowledge or produce a plausible answer. It must show that a student can exercise judgment, make decisions and defend them.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre Is AI‑assisted thinking devaluing business degrees?? A explicação técnica revelada pela Phys.org Science é fascinante: As AI models improve, high-quality knowledge is becoming easier to access. A degree therefore has to certify something more durable than the ability to retrieve knowledge or produce a plausible answer. It must show that a student can exercise judgment, make decisions and defend them. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre Is AI‑assisted thinking devaluing business degrees??",
+      "visual_direction": "High impact visual representing Is AI‑assisted thinking devaluing business degrees?, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "As AI models improve, high-quality knowledge is becoming easier to access. A degree therefore has to certify something more durable than the ability to retrieve knowledge or produc",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "assisted",
+    "thinking",
+    "devaluing",
+    "business",
+    "ciencia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Is AI‑assisted thinking devaluing business degrees? | Fatos verificados via Phys.org Science",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ciencia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Phys.org Science",
+      "url": "https://phys.org/news/2026-11-aiassisted-devaluing-business-degrees.html"
+    }
+  ],
+  "source": "Phys.org Science",
+  "source_url": "https://phys.org/news/2026-11-aiassisted-devaluing-business-degrees.html",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
