@@ -1,0 +1,67 @@
+{
+  "id": "20261129-185542-d79eab591d06f66c",
+  "status": "ready_for_production",
+  "created_at": "2026-11-29T18:55:42.638538+00:00",
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "WHY",
+  "category": "seguranca_internet",
+  "topic": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+  "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre How to Run Your Favorite Vintage 1990s Screensavers on Your Mac?",
+  "angle": "Curiosidade e impacto de How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+  "summary": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre How to Run Your Favorite Vintage 1990s Screensavers on Your Mac? A explicação técnica revelada pela Wired é fascinante: The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre How to Run Your Favorite Vintage 1990s Screensavers on Your Mac?",
+      "visual_direction": "High impact visual representing How to Run Your Favorite Vintage 1990s Screensavers on Your Mac, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Your",
+    "Favorite",
+    "Vintage",
+    "1990s",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac | Fatos verificados via Wired",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/"
+    }
+  ],
+  "source": "Wired",
+  "source_url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
