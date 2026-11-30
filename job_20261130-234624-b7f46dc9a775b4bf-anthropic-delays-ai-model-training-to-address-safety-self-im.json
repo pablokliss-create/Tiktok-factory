@@ -1,0 +1,67 @@
+{
+  "id": "20261130-234624-b7f46dc9a775b4bf",
+  "status": "ready_for_production",
+  "created_at": "2026-11-30T23:46:24.758317+00:00",
+  "published_at": "2026-11-30T17:22:08+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Anthropic delays AI model training to address safety, \"self improvement\" concerns.",
+  "angle": "Curiosidade e impacto de Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Anthropic delays AI model training to address safety, \"self improvement\" concerns. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Anthropic delays AI model training to address safety, \"self improvement\" concerns.",
+      "visual_direction": "High impact visual representing Anthropic delays AI model training to address safety, \"self improvement\" concerns, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Anthropic",
+    "delays",
+    "model",
+    "training",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Anthropic delays AI model training to address safety, \"self improvement\" concerns | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

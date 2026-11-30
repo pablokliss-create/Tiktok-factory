@@ -1,0 +1,67 @@
+{
+  "id": "20261130-234624-1cf5e2a0865914d8",
+  "status": "ready_for_production",
+  "created_at": "2026-11-30T23:46:24.758317+00:00",
+  "published_at": "2026-11-30T16:16:57+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Hubble Studies Galaxy Similar to Milky Way",
+  "title": "Hubble Studies Galaxy Similar to Milky Way",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Hubble Studies Galaxy Similar to Milky Way.",
+  "angle": "Curiosidade e impacto de Hubble Studies Galaxy Similar to Milky Way",
+  "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Hubble Studies Galaxy Similar to Milky Way. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Hubble Studies Galaxy Similar to Milky Way.",
+      "visual_direction": "High impact visual representing Hubble Studies Galaxy Similar to Milky Way, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. With its graceful spiral arms and cen",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Hubble",
+    "Studies",
+    "Galaxy",
+    "Similar",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Hubble Studies Galaxy Similar to Milky Way | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
