@@ -1,0 +1,67 @@
+{
+  "id": "20261130-005629-26c66f655835604d",
+  "status": "ready_for_production",
+  "created_at": "2026-11-30T00:56:29.395038+00:00",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "language": "pt-BR",
+  "score": 80,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+  "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: India’s Astrobase raises $75M to build SpaceX-style reusable rockets.",
+  "angle": "Curiosidade e impacto de India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+  "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: India’s Astrobase raises $75M to build SpaceX-style reusable rockets. De acordo com relatórios publicados pela TechCrunch, os novos dados confirmam: The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: India’s Astrobase raises $75M to build SpaceX-style reusable rockets.",
+      "visual_direction": "High impact visual representing India’s Astrobase raises $75M to build SpaceX-style reusable rockets, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "India",
+    "Astrobase",
+    "raises",
+    "build",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets | Fatos verificados via TechCrunch",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    }
+  ],
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "20261130-005629-6ca06c654b52b9bd",
+  "status": "ready_for_production",
+  "created_at": "2026-11-30T00:56:29.395038+00:00",
+  "published_at": "2026-11-29T20:20:12+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Is the newsletter business slowing down?",
+  "title": "Is the newsletter business slowing down?",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Is the newsletter business slowing down?.",
+  "angle": "Curiosidade e impacto de Is the newsletter business slowing down?",
+  "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Is the newsletter business slowing down?. De acordo com relatórios publicados pela TechCrunch, os novos dados confirmam: Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Is the newsletter business slowing down?.",
+      "visual_direction": "High impact visual representing Is the newsletter business slowing down?, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "newsletter",
+    "business",
+    "slowing",
+    "down",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Is the newsletter business slowing down? | Fatos verificados via TechCrunch",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+    }
+  ],
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
