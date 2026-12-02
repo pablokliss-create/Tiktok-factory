@@ -1,0 +1,67 @@
+{
+  "id": "20261202-081915-69f84e511df0d60e",
+  "status": "ready_for_production",
+  "created_at": "2026-12-02T08:19:15.763471+00:00",
+  "published_at": "2026-12-01T10:25:16+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "ia",
+  "topic": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Anthropic’s bombshell cryptography breakthrough is kind of fine, actually.",
+  "angle": "Curiosidade e impacto de Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. &#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Anthropic’s bombshell cryptography breakthrough is kind of fine, actually. De acordo com relatórios publicados pela MIT Technology Review, os novos dados confirmam: Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. &#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Anthropic’s bombshell cryptography breakthrough is kind of fine, actually.",
+      "visual_direction": "High impact visual representing Anthropic’s bombshell cryptography breakthrough is kind of fine, actually, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Anthropic",
+    "bombshell",
+    "cryptography",
+    "breakthrough",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

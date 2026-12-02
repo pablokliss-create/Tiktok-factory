@@ -1,0 +1,66 @@
+{
+  "id": "20261202-081915-a61797e3fb5a611d",
+  "status": "ready_for_production",
+  "created_at": "2026-12-02T08:19:15.763471+00:00",
+  "published_at": "2026-12-01T16:13:32+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Hubble Spots Sea of Stars",
+  "title": "Hubble Spots Sea of Stars",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Hubble Spots Sea of Stars.",
+  "angle": "Curiosidade e impacto de Hubble Spots Sea of Stars",
+  "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Hubble Spots Sea of Stars. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Hubble Spots Sea of Stars.",
+      "visual_direction": "High impact visual representing Hubble Spots Sea of Stars, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sk",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Hubble",
+    "Spots",
+    "Stars",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Hubble Spots Sea of Stars | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
