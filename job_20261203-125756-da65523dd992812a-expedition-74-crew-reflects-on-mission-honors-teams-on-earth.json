@@ -1,0 +1,67 @@
+{
+  "id": "20261203-125756-da65523dd992812a",
+  "status": "ready_for_production",
+  "created_at": "2026-12-03T12:57:56.891015+00:00",
+  "published_at": "2026-12-02T20:22:56+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+  "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Expedition 74 Crew Reflects on Mission, Honors Teams on Earth.",
+  "angle": "Curiosidade e impacto de Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+  "summary": "17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. &#160;&#160; The evening began with remarks from [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Expedition 74 Crew Reflects on Mission, Honors Teams on Earth. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. &#160;&#160; The evening began with remarks from [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Expedition 74 Crew Reflects on Mission, Honors Teams on Earth.",
+      "visual_direction": "High impact visual representing Expedition 74 Crew Reflects on Mission, Honors Teams on Earth, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expeditio",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Expedition",
+    "Crew",
+    "Reflects",
+    "Mission",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

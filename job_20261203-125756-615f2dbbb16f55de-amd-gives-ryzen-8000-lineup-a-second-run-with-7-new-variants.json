@@ -1,0 +1,67 @@
+{
+  "id": "20261203-125756-615f2dbbb16f55de",
+  "status": "ready_for_production",
+  "created_at": "2026-12-03T12:57:56.891015+00:00",
+  "published_at": "2026-12-03T12:15:38+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+  "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: AMD gives Ryzen 8000 lineup a second run with 7 new variants.",
+  "angle": "Curiosidade e impacto de AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+  "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: AMD gives Ryzen 8000 lineup a second run with 7 new variants. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: New chip models match old variants, with 100 MHz trimmed off the clock speed. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: AMD gives Ryzen 8000 lineup a second run with 7 new variants.",
+      "visual_direction": "High impact visual representing AMD gives Ryzen 8000 lineup a second run with 7 new variants, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "gives",
+    "Ryzen",
+    "8000",
+    "lineup",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "AMD gives Ryzen 8000 lineup a second run with 7 new variants | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

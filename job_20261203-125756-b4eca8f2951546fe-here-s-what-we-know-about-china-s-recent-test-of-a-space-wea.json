@@ -1,0 +1,67 @@
+{
+  "id": "20261203-125756-b4eca8f2951546fe",
+  "status": "ready_for_production",
+  "created_at": "2026-12-03T12:57:56.891015+00:00",
+  "published_at": "2026-12-03T00:54:35+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Here's what we know about China's recent test of a space weapon",
+  "title": "Here's what we know about China's recent test of a space weapon",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Here's what we know about China's recent test of a space weapon.",
+  "angle": "Curiosidade e impacto de Here's what we know about China's recent test of a space weapon",
+  "summary": "The test unfolded several hundred miles above Earth in late October.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Here's what we know about China's recent test of a space weapon. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: The test unfolded several hundred miles above Earth in late October. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Here's what we know about China's recent test of a space weapon.",
+      "visual_direction": "High impact visual representing Here's what we know about China's recent test of a space weapon, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The test unfolded several hundred miles above Earth in late October.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Here",
+    "what",
+    "know",
+    "about",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Here's what we know about China's recent test of a space weapon | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
