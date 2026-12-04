@@ -1,0 +1,66 @@
+{
+  "id": "20261204-081352-534bf96c19180204",
+  "status": "ready_for_production",
+  "created_at": "2026-12-04T08:13:52.787780+00:00",
+  "published_at": "2026-12-03T17:00:00+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "I Am Artemis: Patricia Ortiz",
+  "title": "I Am Artemis: Patricia Ortiz",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: I Am Artemis: Patricia Ortiz.",
+  "angle": "Curiosidade e impacto de I Am Artemis: Patricia Ortiz",
+  "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: I Am Artemis: Patricia Ortiz. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: I Am Artemis: Patricia Ortiz.",
+      "visual_direction": "High impact visual representing I Am Artemis: Patricia Ortiz, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Artemis",
+    "Patricia",
+    "Ortiz",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "I Am Artemis: Patricia Ortiz | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

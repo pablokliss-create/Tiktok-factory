@@ -1,0 +1,67 @@
+{
+  "id": "20261204-081352-88a93be3e3cf1ac2",
+  "status": "ready_for_production",
+  "created_at": "2026-12-04T08:13:52.787780+00:00",
+  "published_at": "2026-12-03T18:00:00+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+  "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: First Portion of NASA Hybrid Jet Engine Project Yields Successes.",
+  "angle": "Curiosidade e impacto de First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+  "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: First Portion of NASA Hybrid Jet Engine Project Yields Successes. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: First Portion of NASA Hybrid Jet Engine Project Yields Successes.",
+      "visual_direction": "High impact visual representing First Portion of NASA Hybrid Jet Engine Project Yields Successes, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "First",
+    "Portion",
+    "NASA",
+    "Hybrid",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "First Portion of NASA Hybrid Jet Engine Project Yields Successes | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

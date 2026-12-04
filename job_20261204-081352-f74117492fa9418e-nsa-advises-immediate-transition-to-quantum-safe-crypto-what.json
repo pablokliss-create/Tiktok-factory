@@ -1,0 +1,67 @@
+{
+  "id": "20261204-081352-f74117492fa9418e",
+  "status": "ready_for_production",
+  "created_at": "2026-12-04T08:13:52.787780+00:00",
+  "published_at": "2026-12-03T19:28:02+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+  "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NSA advises immediate transition to quantum-safe crypto. What you should know..",
+  "angle": "Curiosidade e impacto de NSA advises immediate transition to quantum-safe crypto. What you should know.",
+  "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NSA advises immediate transition to quantum-safe crypto. What you should know.. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: Something is definitely afoot, but the NSA's vagueness makes it hard to know what. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NSA advises immediate transition to quantum-safe crypto. What you should know..",
+      "visual_direction": "High impact visual representing NSA advises immediate transition to quantum-safe crypto. What you should know., cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "advises",
+    "immediate",
+    "transition",
+    "quantum",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NSA advises immediate transition to quantum-safe crypto. What you should know. | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
