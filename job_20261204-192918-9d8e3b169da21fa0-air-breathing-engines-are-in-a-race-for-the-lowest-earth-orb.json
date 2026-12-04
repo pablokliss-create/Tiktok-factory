@@ -1,0 +1,67 @@
+{
+  "id": "20261204-192918-9d8e3b169da21fa0",
+  "status": "ready_for_production",
+  "created_at": "2026-12-04T19:29:18.244511+00:00",
+  "published_at": "2026-12-04T10:00:00+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "ia",
+  "topic": "Air-breathing engines are in a race for the lowest Earth orbits",
+  "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Air-breathing engines are in a race for the lowest Earth orbits.",
+  "angle": "Curiosidade e impacto de Air-breathing engines are in a race for the lowest Earth orbits",
+  "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Air-breathing engines are in a race for the lowest Earth orbits. De acordo com relatórios publicados pela MIT Technology Review, os novos dados confirmam: An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Air-breathing engines are in a race for the lowest Earth orbits.",
+      "visual_direction": "High impact visual representing Air-breathing engines are in a race for the lowest Earth orbits, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "breathing",
+    "engines",
+    "race",
+    "lowest",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Air-breathing engines are in a race for the lowest Earth orbits | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

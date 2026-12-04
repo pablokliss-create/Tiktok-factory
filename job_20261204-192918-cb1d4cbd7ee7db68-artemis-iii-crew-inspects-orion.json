@@ -1,0 +1,67 @@
+{
+  "id": "20261204-192918-cb1d4cbd7ee7db68",
+  "status": "ready_for_production",
+  "created_at": "2026-12-04T19:29:18.244511+00:00",
+  "published_at": "2026-12-04T17:19:39+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Artemis III Crew Inspects Orion",
+  "title": "Artemis III Crew Inspects Orion",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Artemis III Crew Inspects Orion.",
+  "angle": "Curiosidade e impacto de Artemis III Crew Inspects Orion",
+  "summary": "17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Artemis III Crew Inspects Orion. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Artemis III Crew Inspects Orion.",
+      "visual_direction": "High impact visual representing Artemis III Crew Inspects Orion, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Artemis",
+    "Crew",
+    "Inspects",
+    "Orion",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Artemis III Crew Inspects Orion | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
