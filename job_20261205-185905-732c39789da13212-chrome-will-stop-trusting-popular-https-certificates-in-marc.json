@@ -1,0 +1,67 @@
+{
+  "id": "20261205-185905-732c39789da13212",
+  "status": "ready_for_production",
+  "created_at": "2026-12-05T18:59:05.211343+00:00",
+  "published_at": "2026-12-04T20:09:20+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Chrome will stop trusting popular HTTPS certificates in March",
+  "title": "Chrome will stop trusting popular HTTPS certificates in March",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Chrome will stop trusting popular HTTPS certificates in March.",
+  "angle": "Curiosidade e impacto de Chrome will stop trusting popular HTTPS certificates in March",
+  "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Chrome will stop trusting popular HTTPS certificates in March. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: Google is suddenly hitting the gas on post-quantum HTTPS. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Chrome will stop trusting popular HTTPS certificates in March.",
+      "visual_direction": "High impact visual representing Chrome will stop trusting popular HTTPS certificates in March, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Chrome",
+    "will",
+    "stop",
+    "trusting",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Chrome will stop trusting popular HTTPS certificates in March | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
