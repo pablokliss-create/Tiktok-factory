@@ -1,0 +1,67 @@
+{
+  "id": "20261206-185621-a467386a17835945",
+  "status": "ready_for_production",
+  "created_at": "2026-12-06T18:56:21.572711+00:00",
+  "published_at": "2026-12-06T18:36:49+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "NOW",
+  "category": "seguranca_internet",
+  "topic": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Principal Financial Group hit by cyberattack, takes systems offline.",
+  "angle": "Curiosidade e impacto de Principal Financial Group hit by cyberattack, takes systems offline",
+  "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Principal Financial Group hit by cyberattack, takes systems offline. De acordo com relatórios publicados pela BleepingComputer, os novos dados confirmam: Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Principal Financial Group hit by cyberattack, takes systems offline.",
+      "visual_direction": "High impact visual representing Principal Financial Group hit by cyberattack, takes systems offline, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Principal",
+    "Financial",
+    "Group",
+    "cyberattack",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Principal Financial Group hit by cyberattack, takes systems offline | Fatos verificados via BleepingComputer",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+    }
+  ],
+  "source": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
