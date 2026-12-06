@@ -1,0 +1,67 @@
+{
+  "id": "20261206-004552-737b1b1e146cc16d",
+  "status": "ready_for_production",
+  "created_at": "2026-12-06T00:45:52.075638+00:00",
+  "published_at": "2026-12-05T20:24:32+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "US official: China tested a new kind of space weapon nobody else has",
+  "title": "US official: China tested a new kind of space weapon nobody else has",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: US official: China tested a new kind of space weapon nobody else has.",
+  "angle": "Curiosidade e impacto de US official: China tested a new kind of space weapon nobody else has",
+  "summary": "\"China appears to have done something the United States has not done.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: US official: China tested a new kind of space weapon nobody else has. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: \"China appears to have done something the United States has not done. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: US official: China tested a new kind of space weapon nobody else has.",
+      "visual_direction": "High impact visual representing US official: China tested a new kind of space weapon nobody else has, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "\"China appears to have done something the United States has not done.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "official",
+    "China",
+    "tested",
+    "kind",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "US official: China tested a new kind of space weapon nobody else has | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

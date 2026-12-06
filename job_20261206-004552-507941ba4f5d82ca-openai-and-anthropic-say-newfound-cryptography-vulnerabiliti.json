@@ -1,0 +1,67 @@
+{
+  "id": "20261206-004552-507941ba4f5d82ca",
+  "status": "ready_for_production",
+  "created_at": "2026-12-06T00:45:52.075638+00:00",
+  "published_at": "2026-12-05T20:22:40+00:00",
+  "language": "pt-BR",
+  "score": 80,
+  "format": "STORY",
+  "category": "curiosidades_tech",
+  "topic": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "hook": "A história real por trás de OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ é muito mais impressionante do que parece.",
+  "angle": "Curiosidade e impacto de OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+  "script": "A história real por trás de OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ é muito mais impressionante do que parece. Tudo começou com uma série de eventos documentados pela TechCrunch: OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies. O resultado final surpreendeu até mesmo os especialistas envolvidos. Qual lição você tira dessa reviravolta?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "A história real por trás de OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ é muito mais impressionante do que parece.",
+      "visual_direction": "High impact visual representing OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "OpenAI",
+    "Anthropic",
+    "newfound",
+    "cryptography",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ | Fatos verificados via TechCrunch",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

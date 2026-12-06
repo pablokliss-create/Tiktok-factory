@@ -1,0 +1,67 @@
+{
+  "id": "20261206-004552-403d9b71690aa977",
+  "status": "ready_for_production",
+  "created_at": "2026-12-06T00:45:52.075638+00:00",
+  "published_at": "2026-12-05T20:33:30+00:00",
+  "language": "pt-BR",
+  "score": 80,
+  "format": "NOW",
+  "category": "seguranca_internet",
+  "topic": "Mixpanel discloses new security breach impacting customers",
+  "title": "Mixpanel discloses new security breach impacting customers",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Mixpanel discloses new security breach impacting customers.",
+  "angle": "Curiosidade e impacto de Mixpanel discloses new security breach impacting customers",
+  "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Mixpanel discloses new security breach impacting customers. De acordo com relatórios publicados pela BleepingComputer, os novos dados confirmam: Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Mixpanel discloses new security breach impacting customers.",
+      "visual_direction": "High impact visual representing Mixpanel discloses new security breach impacting customers, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Mixpanel",
+    "discloses",
+    "security",
+    "breach",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Mixpanel discloses new security breach impacting customers | Fatos verificados via BleepingComputer",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    }
+  ],
+  "source": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
