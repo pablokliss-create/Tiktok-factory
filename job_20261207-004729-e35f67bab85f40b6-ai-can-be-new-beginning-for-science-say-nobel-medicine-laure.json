@@ -1,0 +1,67 @@
+{
+  "id": "20261207-004729-e35f67bab85f40b6",
+  "status": "ready_for_production",
+  "created_at": "2026-12-07T00:47:29.727283+00:00",
+  "published_at": "2026-12-06T20:29:48+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "NOW",
+  "category": "ciencia",
+  "topic": "AI can be new beginning for science, say Nobel medicine laureates",
+  "title": "AI can be new beginning for science, say Nobel medicine laureates",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: AI can be new beginning for science, say Nobel medicine laureates.",
+  "angle": "Curiosidade e impacto de AI can be new beginning for science, say Nobel medicine laureates",
+  "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: AI can be new beginning for science, say Nobel medicine laureates. De acordo com relatórios publicados pela Phys.org Science, os novos dados confirmam: Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: AI can be new beginning for science, say Nobel medicine laureates.",
+      "visual_direction": "High impact visual representing AI can be new beginning for science, say Nobel medicine laureates, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of t",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "beginning",
+    "science",
+    "Nobel",
+    "medicine",
+    "ciencia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "AI can be new beginning for science, say Nobel medicine laureates | Fatos verificados via Phys.org Science",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ciencia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Phys.org Science",
+      "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html"
+    }
+  ],
+  "source": "Phys.org Science",
+  "source_url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "20261207-004729-e8f2b7a1b829ec32",
+  "status": "ready_for_production",
+  "created_at": "2026-12-07T00:47:29.727283+00:00",
+  "published_at": "2026-12-06T17:23:14+00:00",
+  "language": "pt-BR",
+  "score": 80,
+  "format": "NOW",
+  "category": "seguranca_internet",
+  "topic": "FBI urges automated defenses against AI-powered cyberattacks",
+  "title": "FBI urges automated defenses against AI-powered cyberattacks",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: FBI urges automated defenses against AI-powered cyberattacks.",
+  "angle": "Curiosidade e impacto de FBI urges automated defenses against AI-powered cyberattacks",
+  "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: FBI urges automated defenses against AI-powered cyberattacks. De acordo com relatórios publicados pela BleepingComputer, os novos dados confirmam: The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: FBI urges automated defenses against AI-powered cyberattacks.",
+      "visual_direction": "High impact visual representing FBI urges automated defenses against AI-powered cyberattacks, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "urges",
+    "automated",
+    "defenses",
+    "against",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "FBI urges automated defenses against AI-powered cyberattacks | Fatos verificados via BleepingComputer",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    }
+  ],
+  "source": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
