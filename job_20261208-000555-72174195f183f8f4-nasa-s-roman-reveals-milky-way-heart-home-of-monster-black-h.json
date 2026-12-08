@@ -1,0 +1,67 @@
+{
+  "id": "20261208-000555-72174195f183f8f4",
+  "status": "ready_for_production",
+  "created_at": "2026-12-08T00:05:55.600620+00:00",
+  "published_at": "2026-12-07T20:36:13+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+  "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole?",
+  "angle": "Curiosidade e impacto de NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+  "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole? A explicação técnica revelada pela NASA News é fascinante: A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole?",
+      "visual_direction": "High impact visual representing NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monda",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Roman",
+    "Reveals",
+    "Milky",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

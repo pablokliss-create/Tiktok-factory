@@ -1,0 +1,67 @@
+{
+  "id": "20261208-000555-0b05e9544dcb1f67",
+  "status": "ready_for_production",
+  "created_at": "2026-12-08T00:05:55.600620+00:00",
+  "published_at": "2026-12-07T23:12:16+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "NASA’s Roman Space Telescope First Images Revealed",
+  "title": "NASA’s Roman Space Telescope First Images Revealed",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre NASA’s Roman Space Telescope First Images Revealed?",
+  "angle": "Curiosidade e impacto de NASA’s Roman Space Telescope First Images Revealed",
+  "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in [&#8230;].",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre NASA’s Roman Space Telescope First Images Revealed? A explicação técnica revelada pela NASA News é fascinante: NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in [&#8230;]. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre NASA’s Roman Space Telescope First Images Revealed?",
+      "visual_direction": "High impact visual representing NASA’s Roman Space Telescope First Images Revealed, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Roman",
+    "Space",
+    "Telescope",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA’s Roman Space Telescope First Images Revealed | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
