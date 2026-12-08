@@ -1,0 +1,67 @@
+{
+  "id": "20261208-220723-5859a5e020e0086e",
+  "status": "ready_for_production",
+  "created_at": "2026-12-08T22:07:23.880688+00:00",
+  "published_at": "2026-12-08T17:50:34+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+  "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region.",
+  "angle": "Curiosidade e impacto de NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+  "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi. ” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi. ” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region.",
+      "visual_direction": "High impact visual representing NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi. ” The composite was generated using 88 images taken by the rover’s Mas",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Perseverance",
+    "Views",
+    "Boulder",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

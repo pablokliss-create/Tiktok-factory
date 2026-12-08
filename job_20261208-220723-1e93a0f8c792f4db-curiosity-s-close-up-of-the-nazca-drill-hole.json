@@ -1,0 +1,67 @@
+{
+  "id": "20261208-220723-1e93a0f8c792f4db",
+  "status": "ready_for_production",
+  "created_at": "2026-12-08T22:07:23.880688+00:00",
+  "published_at": "2026-12-08T17:46:49+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+  "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Curiosity’s Close-Up of the ‘Nazca’ Drill Hole.",
+  "angle": "Curiosidade e impacto de Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+  "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Curiosity’s Close-Up of the ‘Nazca’ Drill Hole. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Curiosity’s Close-Up of the ‘Nazca’ Drill Hole.",
+      "visual_direction": "High impact visual representing Curiosity’s Close-Up of the ‘Nazca’ Drill Hole, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” w",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Curiosity",
+    "Close",
+    "Nazca",
+    "Drill",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
