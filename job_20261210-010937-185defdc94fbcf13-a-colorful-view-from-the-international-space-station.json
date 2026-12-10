@@ -1,0 +1,67 @@
+{
+  "id": "20261210-010937-185defdc94fbcf13",
+  "status": "ready_for_production",
+  "created_at": "2026-12-10T01:09:37.822225+00:00",
+  "published_at": "2026-12-09T18:50:48+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "A Colorful View from the International Space Station",
+  "title": "A Colorful View from the International Space Station",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre A Colorful View from the International Space Station?",
+  "angle": "Curiosidade e impacto de A Colorful View from the International Space Station",
+  "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre A Colorful View from the International Space Station? A explicação técnica revelada pela NASA News é fascinante: The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre A Colorful View from the International Space Station?",
+      "visual_direction": "High impact visual representing A Colorful View from the International Space Station, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited abo",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Colorful",
+    "View",
+    "from",
+    "International",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "A Colorful View from the International Space Station | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "20261210-010937-f950e97000360e41",
+  "status": "ready_for_production",
+  "created_at": "2026-12-10T01:09:37.822225+00:00",
+  "published_at": "2026-12-09T21:58:09+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA Awards Moon Base Transportation Engineering Support Contract",
+  "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA Awards Moon Base Transportation Engineering Support Contract.",
+  "angle": "Curiosidade e impacto de NASA Awards Moon Base Transportation Engineering Support Contract",
+  "summary": "NASA has selected a. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA Awards Moon Base Transportation Engineering Support Contract. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: NASA has selected a. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA Awards Moon Base Transportation Engineering Support Contract.",
+      "visual_direction": "High impact visual representing NASA Awards Moon Base Transportation Engineering Support Contract, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA has selected a. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Awards",
+    "Moon",
+    "Base",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA Awards Moon Base Transportation Engineering Support Contract | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

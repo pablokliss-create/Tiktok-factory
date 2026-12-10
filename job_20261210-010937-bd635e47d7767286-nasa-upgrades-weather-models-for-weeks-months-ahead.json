@@ -1,0 +1,67 @@
+{
+  "id": "20261210-010937-bd635e47d7767286",
+  "status": "ready_for_production",
+  "created_at": "2026-12-10T01:09:37.822225+00:00",
+  "published_at": "2026-12-09T20:41:16+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+  "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA Upgrades Weather Models for Weeks, Months Ahead.",
+  "angle": "Curiosidade e impacto de NASA Upgrades Weather Models for Weeks, Months Ahead",
+  "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA Upgrades Weather Models for Weeks, Months Ahead. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA Upgrades Weather Models for Weeks, Months Ahead.",
+      "visual_direction": "High impact visual representing NASA Upgrades Weather Models for Weeks, Months Ahead, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Upgrades",
+    "Weather",
+    "Models",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA Upgrades Weather Models for Weeks, Months Ahead | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
