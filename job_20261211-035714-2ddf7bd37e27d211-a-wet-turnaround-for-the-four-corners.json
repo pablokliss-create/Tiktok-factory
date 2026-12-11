@@ -1,0 +1,66 @@
+{
+  "id": "20261211-035714-2ddf7bd37e27d211",
+  "status": "ready_for_production",
+  "created_at": "2026-12-11T03:57:14.899688+00:00",
+  "published_at": "2026-12-10T05:01:00+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "A Wet Turnaround for the Four Corners",
+  "title": "A Wet Turnaround for the Four Corners",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre A Wet Turnaround for the Four Corners?",
+  "angle": "Curiosidade e impacto de A Wet Turnaround for the Four Corners",
+  "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre A Wet Turnaround for the Four Corners? A explicação técnica revelada pela NASA News é fascinante: Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre A Wet Turnaround for the Four Corners?",
+      "visual_direction": "High impact visual representing A Wet Turnaround for the Four Corners, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Turnaround",
+    "Four",
+    "Corners",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "A Wet Turnaround for the Four Corners | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

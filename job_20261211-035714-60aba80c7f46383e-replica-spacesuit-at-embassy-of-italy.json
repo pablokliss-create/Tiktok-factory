@@ -1,0 +1,67 @@
+{
+  "id": "20261211-035714-60aba80c7f46383e",
+  "status": "ready_for_production",
+  "created_at": "2026-12-11T03:57:14.899688+00:00",
+  "published_at": "2026-12-10T16:12:40+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Replica Spacesuit at Embassy of Italy",
+  "title": "Replica Spacesuit at Embassy of Italy",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Replica Spacesuit at Embassy of Italy.",
+  "angle": "Curiosidade e impacto de Replica Spacesuit at Embassy of Italy",
+  "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy&#8217;s role in supporting NASA&#8217;s Moon Base [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Replica Spacesuit at Embassy of Italy. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy&#8217;s role in supporting NASA&#8217;s Moon Base [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Replica Spacesuit at Embassy of Italy.",
+      "visual_direction": "High impact visual representing Replica Spacesuit at Embassy of Italy, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mari",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Replica",
+    "Spacesuit",
+    "Embassy",
+    "Italy",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Replica Spacesuit at Embassy of Italy | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
