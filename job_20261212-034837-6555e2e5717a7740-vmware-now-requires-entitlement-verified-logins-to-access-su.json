@@ -1,0 +1,67 @@
+{
+  "id": "20261212-034837-6555e2e5717a7740",
+  "status": "ready_for_production",
+  "created_at": "2026-12-12T03:48:37.390598+00:00",
+  "published_at": "2026-12-11T21:21:37+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "VMware now requires “entitlement-verified logins” to access support articles",
+  "title": "VMware now requires “entitlement-verified logins” to access support articles",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: VMware now requires “entitlement-verified logins” to access support articles.",
+  "angle": "Curiosidade e impacto de VMware now requires “entitlement-verified logins” to access support articles",
+  "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: VMware now requires “entitlement-verified logins” to access support articles. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: This will boost \"platform security,\" Broadcom tells Ars. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: VMware now requires “entitlement-verified logins” to access support articles.",
+      "visual_direction": "High impact visual representing VMware now requires “entitlement-verified logins” to access support articles, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "VMware",
+    "requires",
+    "entitlement",
+    "verified",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "VMware now requires “entitlement-verified logins” to access support articles | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

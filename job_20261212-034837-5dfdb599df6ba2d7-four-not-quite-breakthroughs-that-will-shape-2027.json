@@ -1,0 +1,67 @@
+{
+  "id": "20261212-034837-5dfdb599df6ba2d7",
+  "status": "ready_for_production",
+  "created_at": "2026-12-12T03:48:37.390598+00:00",
+  "published_at": "2026-12-11T10:00:00+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "ia",
+  "topic": "Four not-quite-breakthroughs that will shape 2027",
+  "title": "Four not-quite-breakthroughs that will shape 2027",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Four not-quite-breakthroughs that will shape 2027.",
+  "angle": "Curiosidade e impacto de Four not-quite-breakthroughs that will shape 2027",
+  "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Four not-quite-breakthroughs that will shape 2027. De acordo com relatórios publicados pela MIT Technology Review, os novos dados confirmam: Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Four not-quite-breakthroughs that will shape 2027.",
+      "visual_direction": "High impact visual representing Four not-quite-breakthroughs that will shape 2027, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience kno",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Four",
+    "quite",
+    "breakthroughs",
+    "that",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Four not-quite-breakthroughs that will shape 2027 | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

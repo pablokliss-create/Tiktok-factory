@@ -1,0 +1,67 @@
+{
+  "id": "20261212-034837-e7a24f861280469c",
+  "status": "ready_for_production",
+  "created_at": "2026-12-12T03:48:37.390598+00:00",
+  "published_at": "2026-12-11T10:00:00+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "NOW",
+  "category": "ia",
+  "topic": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+  "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: AI is infiltrating IVF. We don’t know if it’s actually helping..",
+  "angle": "Curiosidade e impacto de AI is infiltrating IVF. We don’t know if it’s actually helping.",
+  "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: AI is infiltrating IVF. We don’t know if it’s actually helping.. De acordo com relatórios publicados pela MIT Technology Review, os novos dados confirmam: Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: AI is infiltrating IVF. We don’t know if it’s actually helping..",
+      "visual_direction": "High impact visual representing AI is infiltrating IVF. We don’t know if it’s actually helping., cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "infiltrating",
+    "know",
+    "actually",
+    "helping",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "AI is infiltrating IVF. We don’t know if it’s actually helping. | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
