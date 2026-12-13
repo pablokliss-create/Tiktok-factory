@@ -1,0 +1,67 @@
+{
+  "id": "20261213-022549-e657a2a158eee155",
+  "status": "ready_for_production",
+  "created_at": "2026-12-13T02:25:49.915345+00:00",
+  "published_at": "2026-12-12T11:00:57+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Astronaut, others' letters to Arthur C. Clarke need your help digitizing.",
+  "angle": "Curiosidade e impacto de Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "summary": "95,000 pages: A transcription odyssey.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Astronaut, others' letters to Arthur C. Clarke need your help digitizing. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: 95,000 pages: A transcription odyssey. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Astronaut, others' letters to Arthur C. Clarke need your help digitizing.",
+      "visual_direction": "High impact visual representing Astronaut, others' letters to Arthur C. Clarke need your help digitizing, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "95,000 pages: A transcription odyssey.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Astronaut",
+    "others",
+    "letters",
+    "Arthur",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

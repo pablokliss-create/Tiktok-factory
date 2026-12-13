@@ -1,0 +1,67 @@
+{
+  "id": "20261213-022549-6b0d46dc77f7b2ad",
+  "status": "ready_for_production",
+  "created_at": "2026-12-13T02:25:49.915345+00:00",
+  "published_at": "2026-12-12T18:06:17+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "WHY",
+  "category": "curiosidades_tech",
+  "topic": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+  "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre Can Rivian’s adventurous spirit survive the robotaxi era??",
+  "angle": "Curiosidade e impacto de Can Rivian’s adventurous spirit survive the robotaxi era?",
+  "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre Can Rivian’s adventurous spirit survive the robotaxi era?? A explicação técnica revelada pela TechCrunch é fascinante: Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre Can Rivian’s adventurous spirit survive the robotaxi era??",
+      "visual_direction": "High impact visual representing Can Rivian’s adventurous spirit survive the robotaxi era?, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Rivian",
+    "adventurous",
+    "spirit",
+    "survive",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Can Rivian’s adventurous spirit survive the robotaxi era? | Fatos verificados via TechCrunch",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+    }
+  ],
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

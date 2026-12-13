@@ -1,0 +1,67 @@
+{
+  "id": "20261213-022549-7588c02d25fb2e4a",
+  "status": "ready_for_production",
+  "created_at": "2026-12-13T02:25:49.915345+00:00",
+  "published_at": "2026-12-12T14:10:19+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "WHY",
+  "category": "seguranca_internet",
+  "topic": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre Mobile Apps Are on the Front Line of Financial Cybercrime?",
+  "angle": "Curiosidade e impacto de Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre Mobile Apps Are on the Front Line of Financial Cybercrime? A explicação técnica revelada pela BleepingComputer é fascinante: AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre Mobile Apps Are on the Front Line of Financial Cybercrime?",
+      "visual_direction": "High impact visual representing Mobile Apps Are on the Front Line of Financial Cybercrime, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. ai examines the growing threat to financial s",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Mobile",
+    "Apps",
+    "Front",
+    "Line",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Mobile Apps Are on the Front Line of Financial Cybercrime | Fatos verificados via BleepingComputer",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+    }
+  ],
+  "source": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
