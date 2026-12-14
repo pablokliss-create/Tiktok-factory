@@ -1,0 +1,67 @@
+{
+  "id": "20261214-021337-4a1f34e6598d006f",
+  "status": "ready_for_production",
+  "created_at": "2026-12-14T02:13:37.635582+00:00",
+  "published_at": "2026-12-13T16:59:26+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+  "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year.",
+  "angle": "Curiosidade e impacto de Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+  "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. &#160; Kazakhstan [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. &#160; Kazakhstan [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year.",
+      "visual_direction": "High impact visual representing Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance sa",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Kazakhstan",
+    "Joins",
+    "Artemis",
+    "Accords",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

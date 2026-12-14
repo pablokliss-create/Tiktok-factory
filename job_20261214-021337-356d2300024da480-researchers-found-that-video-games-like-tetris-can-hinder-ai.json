@@ -1,0 +1,67 @@
+{
+  "id": "20261214-021337-356d2300024da480",
+  "status": "ready_for_production",
+  "created_at": "2026-12-14T02:13:37.635582+00:00",
+  "published_at": "2026-12-13T15:00:00+00:00",
+  "language": "pt-BR",
+  "score": 80,
+  "format": "STORY",
+  "category": "curiosidades_tech",
+  "topic": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "hook": "A história real por trás de Researchers found that video games like Tetris can hinder AI cyberattacks é muito mais impressionante do que parece.",
+  "angle": "Curiosidade e impacto de Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+  "script": "A história real por trás de Researchers found that video games like Tetris can hinder AI cyberattacks é muito mais impressionante do que parece. Tudo começou com uma série de eventos documentados pela TechCrunch: Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks. O resultado final surpreendeu até mesmo os especialistas envolvidos. Qual lição você tira dessa reviravolta?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "A história real por trás de Researchers found that video games like Tetris can hinder AI cyberattacks é muito mais impressionante do que parece.",
+      "visual_direction": "High impact visual representing Researchers found that video games like Tetris can hinder AI cyberattacks, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Researchers",
+    "found",
+    "that",
+    "video",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Researchers found that video games like Tetris can hinder AI cyberattacks | Fatos verificados via TechCrunch",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+  ],
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
