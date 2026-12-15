@@ -1,0 +1,67 @@
+{
+  "id": "20261215-080425-e368ae3c119f7c94",
+  "status": "ready_for_production",
+  "created_at": "2026-12-15T08:04:25.677904+00:00",
+  "published_at": "2026-12-14T21:28:02+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+  "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: SpaceX's next Starship flight will shut main engines down 1 second earlier.",
+  "angle": "Curiosidade e impacto de SpaceX's next Starship flight will shut main engines down 1 second earlier",
+  "summary": "\"The booster is meant to land with tiny residuals.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: SpaceX's next Starship flight will shut main engines down 1 second earlier. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: \"The booster is meant to land with tiny residuals. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: SpaceX's next Starship flight will shut main engines down 1 second earlier.",
+      "visual_direction": "High impact visual representing SpaceX's next Starship flight will shut main engines down 1 second earlier, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "\"The booster is meant to land with tiny residuals.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "SpaceX",
+    "next",
+    "Starship",
+    "flight",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "SpaceX's next Starship flight will shut main engines down 1 second earlier | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

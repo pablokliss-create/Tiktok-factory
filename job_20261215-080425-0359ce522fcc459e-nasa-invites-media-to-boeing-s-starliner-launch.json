@@ -1,0 +1,67 @@
+{
+  "id": "20261215-080425-0359ce522fcc459e",
+  "status": "ready_for_production",
+  "created_at": "2026-12-15T08:04:25.677904+00:00",
+  "published_at": "2026-12-14T21:57:22+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA Invites Media to Boeing’s Starliner Launch",
+  "title": "NASA Invites Media to Boeing’s Starliner Launch",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA Invites Media to Boeing’s Starliner Launch.",
+  "angle": "Curiosidade e impacto de NASA Invites Media to Boeing’s Starliner Launch",
+  "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA Invites Media to Boeing’s Starliner Launch. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA Invites Media to Boeing’s Starliner Launch.",
+      "visual_direction": "High impact visual representing NASA Invites Media to Boeing’s Starliner Launch, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Sta",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Invites",
+    "Media",
+    "Boeing",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA Invites Media to Boeing’s Starliner Launch | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
