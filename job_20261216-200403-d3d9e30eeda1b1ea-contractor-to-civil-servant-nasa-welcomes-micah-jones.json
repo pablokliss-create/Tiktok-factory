@@ -1,0 +1,67 @@
+{
+  "id": "20261216-200403-d3d9e30eeda1b1ea",
+  "status": "ready_for_production",
+  "created_at": "2026-12-16T20:04:03.724314+00:00",
+  "published_at": "2026-12-16T13:16:11+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+  "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Contractor to Civil Servant: NASA Welcomes Micah Jones.",
+  "angle": "Curiosidade e impacto de Contractor to Civil Servant: NASA Welcomes Micah Jones",
+  "summary": "What does a highly specialized plumber for rockets look like. Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Contractor to Civil Servant: NASA Welcomes Micah Jones. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: What does a highly specialized plumber for rockets look like. Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Contractor to Civil Servant: NASA Welcomes Micah Jones.",
+      "visual_direction": "High impact visual representing Contractor to Civil Servant: NASA Welcomes Micah Jones, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "What does a highly specialized plumber for rockets look like. Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Sten",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Contractor",
+    "Civil",
+    "Servant",
+    "NASA",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Contractor to Civil Servant: NASA Welcomes Micah Jones | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

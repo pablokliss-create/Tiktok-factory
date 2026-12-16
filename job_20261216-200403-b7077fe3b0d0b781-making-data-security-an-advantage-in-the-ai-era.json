@@ -1,0 +1,67 @@
+{
+  "id": "20261216-200403-b7077fe3b0d0b781",
+  "status": "ready_for_production",
+  "created_at": "2026-12-16T20:04:03.724314+00:00",
+  "published_at": "2026-12-16T13:00:00+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "WHY",
+  "category": "ia",
+  "topic": "Making data security an advantage in the AI era",
+  "title": "Making data security an advantage in the AI era",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre Making data security an advantage in the AI era?",
+  "angle": "Curiosidade e impacto de Making data security an advantage in the AI era",
+  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre Making data security an advantage in the AI era? A explicação técnica revelada pela MIT Technology Review é fascinante: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre Making data security an advantage in the AI era?",
+      "visual_direction": "High impact visual representing Making data security an advantage in the AI era, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to ex",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Making",
+    "data",
+    "security",
+    "advantage",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Making data security an advantage in the AI era | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

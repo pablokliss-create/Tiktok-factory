@@ -1,0 +1,67 @@
+{
+  "id": "20261216-200403-1f96513a02293ca6",
+  "status": "ready_for_production",
+  "created_at": "2026-12-16T20:04:03.724314+00:00",
+  "published_at": "2026-12-16T18:53:01+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+  "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre EIC: BioSCape – Tracking Biodiversity Using NASA Satellites?",
+  "angle": "Curiosidade e impacto de EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+  "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […].",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre EIC: BioSCape – Tracking Biodiversity Using NASA Satellites? A explicação técnica revelada pela NASA News é fascinante: Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre EIC: BioSCape – Tracking Biodiversity Using NASA Satellites?",
+      "visual_direction": "High impact visual representing EIC: BioSCape – Tracking Biodiversity Using NASA Satellites, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodivers",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "BioSCape",
+    "Tracking",
+    "Biodiversity",
+    "Using",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

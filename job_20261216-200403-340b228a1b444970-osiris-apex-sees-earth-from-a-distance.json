@@ -1,0 +1,67 @@
+{
+  "id": "20261216-200403-340b228a1b444970",
+  "status": "ready_for_production",
+  "created_at": "2026-12-16T20:04:03.724314+00:00",
+  "published_at": "2026-12-16T16:45:01+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "OSIRIS-APEX Sees Earth from a Distance",
+  "title": "OSIRIS-APEX Sees Earth from a Distance",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre OSIRIS-APEX Sees Earth from a Distance?",
+  "angle": "Curiosidade e impacto de OSIRIS-APEX Sees Earth from a Distance",
+  "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers).",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre OSIRIS-APEX Sees Earth from a Distance? A explicação técnica revelada pela NASA News é fascinante: NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre OSIRIS-APEX Sees Earth from a Distance?",
+      "visual_direction": "High impact visual representing OSIRIS-APEX Sees Earth from a Distance, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at alt",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "OSIRIS",
+    "APEX",
+    "Sees",
+    "Earth",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "OSIRIS-APEX Sees Earth from a Distance | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
