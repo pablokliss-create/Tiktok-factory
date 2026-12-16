@@ -1,0 +1,67 @@
+{
+  "id": "20261216-045302-11096e2c7fa8ed75",
+  "status": "ready_for_production",
+  "created_at": "2026-12-16T04:53:02.248337+00:00",
+  "published_at": "2026-12-16T00:30:35+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+  "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors.",
+  "angle": "Curiosidade e impacto de Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+  "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. &#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. &#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors.",
+      "visual_direction": "High impact visual representing Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Making",
+    "Impact",
+    "Johnson",
+    "Recognizes",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

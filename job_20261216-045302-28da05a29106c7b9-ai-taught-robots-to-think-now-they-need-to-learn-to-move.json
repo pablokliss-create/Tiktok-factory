@@ -1,0 +1,67 @@
+{
+  "id": "20261216-045302-28da05a29106c7b9",
+  "status": "ready_for_production",
+  "created_at": "2026-12-16T04:53:02.248337+00:00",
+  "published_at": "2026-12-15T08:24:23+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "WHY",
+  "category": "ia",
+  "topic": "AI taught robots to think. Now they need to learn to move.",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre AI taught robots to think. Now they need to learn to move.?",
+  "angle": "Curiosidade e impacto de AI taught robots to think. Now they need to learn to move.",
+  "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre AI taught robots to think. Now they need to learn to move.? A explicação técnica revelada pela MIT Technology Review é fascinante: Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre AI taught robots to think. Now they need to learn to move.?",
+      "visual_direction": "High impact visual representing AI taught robots to think. Now they need to learn to move., cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing ta",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "taught",
+    "robots",
+    "think",
+    "they",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "AI taught robots to think. Now they need to learn to move. | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
