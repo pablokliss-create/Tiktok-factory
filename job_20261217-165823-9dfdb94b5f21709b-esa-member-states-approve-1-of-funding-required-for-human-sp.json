@@ -1,0 +1,67 @@
+{
+  "id": "20261217-165823-9dfdb94b5f21709b",
+  "status": "ready_for_production",
+  "created_at": "2026-12-17T16:58:23.933890+00:00",
+  "published_at": "2026-12-17T12:15:24+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "ESA member states approve 1% of funding required for human spaceflight program",
+  "title": "ESA member states approve 1% of funding required for human spaceflight program",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: ESA member states approve 1% of funding required for human spaceflight program.",
+  "angle": "Curiosidade e impacto de ESA member states approve 1% of funding required for human spaceflight program",
+  "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: ESA member states approve 1% of funding required for human spaceflight program. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: The real decision on whether Europe will pursue its own human spaceflight program will come in 2028. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: ESA member states approve 1% of funding required for human spaceflight program.",
+      "visual_direction": "High impact visual representing ESA member states approve 1% of funding required for human spaceflight program, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "member",
+    "states",
+    "approve",
+    "funding",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "ESA member states approve 1% of funding required for human spaceflight program | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
