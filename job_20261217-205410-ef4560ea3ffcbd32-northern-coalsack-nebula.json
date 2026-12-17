@@ -1,0 +1,66 @@
+{
+  "id": "20261217-205410-ef4560ea3ffcbd32",
+  "status": "ready_for_production",
+  "created_at": "2026-12-17T20:54:10.049347+00:00",
+  "published_at": "2026-12-17T17:13:58+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Northern Coalsack Nebula",
+  "title": "Northern Coalsack Nebula",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Northern Coalsack Nebula.",
+  "angle": "Curiosidade e impacto de Northern Coalsack Nebula",
+  "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Northern Coalsack Nebula. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Northern Coalsack Nebula.",
+      "visual_direction": "High impact visual representing Northern Coalsack Nebula, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark an",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Northern",
+    "Coalsack",
+    "Nebula",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Northern Coalsack Nebula | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

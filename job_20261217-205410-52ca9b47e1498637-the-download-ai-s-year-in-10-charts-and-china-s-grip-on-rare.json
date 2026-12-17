@@ -1,0 +1,67 @@
+{
+  "id": "20261217-205410-52ca9b47e1498637",
+  "status": "ready_for_production",
+  "created_at": "2026-12-17T20:54:10.049347+00:00",
+  "published_at": "2026-12-17T13:10:00+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "WHY",
+  "category": "ia",
+  "topic": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+  "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre The Download: AI’s year in 10 charts and China’s grip on rare earths?",
+  "angle": "Curiosidade e impacto de The Download: AI’s year in 10 charts and China’s grip on rare earths",
+  "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre The Download: AI’s year in 10 charts and China’s grip on rare earths? A explicação técnica revelada pela MIT Technology Review é fascinante: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre The Download: AI’s year in 10 charts and China’s grip on rare earths?",
+      "visual_direction": "High impact visual representing The Download: AI’s year in 10 charts and China’s grip on rare earths, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what chan",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Download",
+    "year",
+    "charts",
+    "China",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "The Download: AI’s year in 10 charts and China’s grip on rare earths | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

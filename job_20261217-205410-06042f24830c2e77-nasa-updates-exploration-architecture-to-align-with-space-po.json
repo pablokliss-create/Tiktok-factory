@@ -1,0 +1,67 @@
+{
+  "id": "20261217-205410-06042f24830c2e77",
+  "status": "ready_for_production",
+  "created_at": "2026-12-17T20:54:10.049347+00:00",
+  "published_at": "2026-12-17T16:52:46+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "STORY",
+  "category": "espaco",
+  "topic": "NASA Updates Exploration Architecture to Align with Space Policy",
+  "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+  "hook": "A história real por trás de NASA Updates Exploration Architecture to Align with Space Policy é muito mais impressionante do que parece.",
+  "angle": "Curiosidade e impacto de NASA Updates Exploration Architecture to Align with Space Policy",
+  "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars.",
+  "script": "A história real por trás de NASA Updates Exploration Architecture to Align with Space Policy é muito mais impressionante do que parece. Tudo começou com uma série de eventos documentados pela NASA News: NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. O resultado final surpreendeu até mesmo os especialistas envolvidos. Qual lição você tira dessa reviravolta?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "A história real por trás de NASA Updates Exploration Architecture to Align with Space Policy é muito mais impressionante do que parece.",
+      "visual_direction": "High impact visual representing NASA Updates Exploration Architecture to Align with Space Policy, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international p",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Updates",
+    "Exploration",
+    "Architecture",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA Updates Exploration Architecture to Align with Space Policy | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
