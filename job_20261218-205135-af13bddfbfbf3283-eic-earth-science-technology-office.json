@@ -1,0 +1,67 @@
+{
+  "id": "20261218-205135-af13bddfbfbf3283",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T20:51:35.323670+00:00",
+  "published_at": "2026-12-18T16:00:00+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "EIC: Earth Science Technology Office",
+  "title": "EIC: Earth Science Technology Office",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: EIC: Earth Science Technology Office.",
+  "angle": "Curiosidade e impacto de EIC: Earth Science Technology Office",
+  "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: EIC: Earth Science Technology Office. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: EIC: Earth Science Technology Office.",
+      "visual_direction": "High impact visual representing EIC: Earth Science Technology Office, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural syste",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Earth",
+    "Science",
+    "Technology",
+    "Office",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "EIC: Earth Science Technology Office | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

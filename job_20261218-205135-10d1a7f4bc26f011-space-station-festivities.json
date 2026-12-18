@@ -1,0 +1,66 @@
+{
+  "id": "20261218-205135-10d1a7f4bc26f011",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T20:51:35.323670+00:00",
+  "published_at": "2026-12-18T17:10:13+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Space Station Festivities",
+  "title": "Space Station Festivities",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Space Station Festivities.",
+  "angle": "Curiosidade e impacto de Space Station Festivities",
+  "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec. Image credit: NASA.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Space Station Festivities. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec. Image credit: NASA. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Space Station Festivities.",
+      "visual_direction": "High impact visual representing Space Station Festivities, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Space",
+    "Station",
+    "Festivities",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Space Station Festivities | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/space-station-festivities/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

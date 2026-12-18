@@ -1,0 +1,67 @@
+{
+  "id": "20261218-205135-31b7425357e35646",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T20:51:35.323670+00:00",
+  "published_at": "2026-12-18T16:56:28+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+  "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Dragonfly Gears Up to Probe Titan, Element by Element.",
+  "angle": "Curiosidade e impacto de NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+  "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Dragonfly Gears Up to Probe Titan, Element by Element. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Dragonfly Gears Up to Probe Titan, Element by Element.",
+      "visual_direction": "High impact visual representing NASA’s Dragonfly Gears Up to Probe Titan, Element by Element, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Dragonfly",
+    "Gears",
+    "Probe",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

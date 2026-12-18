@@ -1,0 +1,67 @@
+{
+  "id": "20261218-205135-d89e5709ffd0f149",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T20:51:35.323670+00:00",
+  "published_at": "2026-12-18T20:21:49+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+  "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA-Supported Mission to Test Cryogenic Propellant Technologies.",
+  "angle": "Curiosidade e impacto de NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+  "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. &#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA-Supported Mission to Test Cryogenic Propellant Technologies. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. &#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA-Supported Mission to Test Cryogenic Propellant Technologies.",
+      "visual_direction": "High impact visual representing NASA-Supported Mission to Test Cryogenic Propellant Technologies, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. &#160; Known as the Liqui",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Supported",
+    "Mission",
+    "Test",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA-Supported Mission to Test Cryogenic Propellant Technologies | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
