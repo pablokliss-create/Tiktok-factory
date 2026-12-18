@@ -1,0 +1,67 @@
+{
+  "id": "20261218-163116-7149b3b205782d3f",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T16:31:16.096840+00:00",
+  "published_at": "2026-12-18T15:42:24+00:00",
+  "language": "pt-BR",
+  "score": 105,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+  "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA Announces New Awards for 11 Innovative Aerospace Concepts.",
+  "angle": "Curiosidade e impacto de NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+  "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. &#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA Announces New Awards for 11 Innovative Aerospace Concepts. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. &#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA Announces New Awards for 11 Innovative Aerospace Concepts.",
+      "visual_direction": "High impact visual representing NASA Announces New Awards for 11 Innovative Aerospace Concepts, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radi",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Announces",
+    "Awards",
+    "Innovative",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA Announces New Awards for 11 Innovative Aerospace Concepts | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

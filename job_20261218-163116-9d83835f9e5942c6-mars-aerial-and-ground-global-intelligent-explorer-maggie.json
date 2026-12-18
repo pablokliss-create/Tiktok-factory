@@ -1,0 +1,67 @@
+{
+  "id": "20261218-163116-9d83835f9e5942c6",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T16:31:16.096840+00:00",
+  "published_at": "2026-12-18T15:23:15+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+  "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Mars Aerial and Ground Global Intelligent Explorer (MAGGIE).",
+  "angle": "Curiosidade e impacto de Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+  "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Mars Aerial and Ground Global Intelligent Explorer (MAGGIE). De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Mars Aerial and Ground Global Intelligent Explorer (MAGGIE).",
+      "visual_direction": "High impact visual representing Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 1",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Mars",
+    "Aerial",
+    "Ground",
+    "Global",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

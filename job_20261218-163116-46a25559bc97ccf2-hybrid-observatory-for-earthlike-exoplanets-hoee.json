@@ -1,0 +1,67 @@
+{
+  "id": "20261218-163116-46a25559bc97ccf2",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T16:31:16.096840+00:00",
+  "published_at": "2026-12-18T15:21:17+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+  "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Hybrid Observatory for Earthlike Exoplanets (HOEE).",
+  "angle": "Curiosidade e impacto de Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+  "summary": "John MatherNASA Goddard Space Flight Center&#160; The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world&#8217;s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Hybrid Observatory for Earthlike Exoplanets (HOEE). De acordo com relatórios publicados pela NASA News, os novos dados confirmam: John MatherNASA Goddard Space Flight Center&#160; The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world&#8217;s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Hybrid Observatory for Earthlike Exoplanets (HOEE).",
+      "visual_direction": "High impact visual representing Hybrid Observatory for Earthlike Exoplanets (HOEE), cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "John MatherNASA Goddard Space Flight Center&#160; The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (H",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Hybrid",
+    "Observatory",
+    "Earthlike",
+    "Exoplanets",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Hybrid Observatory for Earthlike Exoplanets (HOEE) | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

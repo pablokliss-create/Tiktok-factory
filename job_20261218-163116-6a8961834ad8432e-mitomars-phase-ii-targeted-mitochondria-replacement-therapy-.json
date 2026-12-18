@@ -1,0 +1,67 @@
+{
+  "id": "20261218-163116-6a8961834ad8432e",
+  "status": "ready_for_production",
+  "created_at": "2026-12-18T16:31:16.096840+00:00",
+  "published_at": "2026-12-18T15:19:55+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+  "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance.",
+  "angle": "Curiosidade e impacto de MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+  "summary": "Robert Hinshaw&#160;NASA Ames Research Center&#160; MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Robert Hinshaw&#160;NASA Ames Research Center&#160; MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance.",
+      "visual_direction": "High impact visual representing MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Robert Hinshaw&#160;NASA Ames Research Center&#160; MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "MitoMars",
+    "Phase",
+    "Targeted",
+    "Mitochondria",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
