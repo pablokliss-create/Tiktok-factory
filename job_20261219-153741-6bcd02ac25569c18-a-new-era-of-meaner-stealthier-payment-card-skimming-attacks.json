@@ -1,0 +1,67 @@
+{
+  "id": "20261219-153741-6bcd02ac25569c18",
+  "status": "ready_for_production",
+  "created_at": "2026-12-19T15:37:41.455975+00:00",
+  "published_at": "2026-12-18T17:23:52+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+  "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: A new era of meaner, stealthier payment card skimming attacks is dawning.",
+  "angle": "Curiosidade e impacto de A new era of meaner, stealthier payment card skimming attacks is dawning",
+  "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: A new era of meaner, stealthier payment card skimming attacks is dawning. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: A raft of reports document that more than 100 sites have been infected in recent weeks. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: A new era of meaner, stealthier payment card skimming attacks is dawning.",
+      "visual_direction": "High impact visual representing A new era of meaner, stealthier payment card skimming attacks is dawning, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "meaner",
+    "stealthier",
+    "payment",
+    "card",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "A new era of meaner, stealthier payment card skimming attacks is dawning | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

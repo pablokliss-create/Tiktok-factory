@@ -1,0 +1,67 @@
+{
+  "id": "20261219-153741-00c0858185932003",
+  "status": "ready_for_production",
+  "created_at": "2026-12-19T15:37:41.455975+00:00",
+  "published_at": "2026-12-18T23:22:21+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+  "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Space Technology Early Stage Innovations Smallsat Technology Partnerships Released.",
+  "angle": "Curiosidade e impacto de Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+  "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Space Technology Early Stage Innovations Smallsat Technology Partnerships Released. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026). Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Space Technology Early Stage Innovations Smallsat Technology Partnerships Released.",
+      "visual_direction": "High impact visual representing Space Technology Early Stage Innovations Smallsat Technology Partnerships Released, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an ap",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Space",
+    "Technology",
+    "Early",
+    "Stage",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
