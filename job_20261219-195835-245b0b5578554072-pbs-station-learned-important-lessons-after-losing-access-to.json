@@ -1,0 +1,67 @@
+{
+  "id": "20261219-195835-245b0b5578554072",
+  "status": "ready_for_production",
+  "created_at": "2026-12-19T19:58:35.912543+00:00",
+  "published_at": "2026-12-18T22:55:08+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: PBS station learned “important lessons” after losing access to 50TB of data.",
+  "angle": "Curiosidade e impacto de PBS station learned “important lessons” after losing access to 50TB of data",
+  "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: PBS station learned “important lessons” after losing access to 50TB of data. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: Nine PBS couldn't access the data after its cloud service provider ghosted it. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: PBS station learned “important lessons” after losing access to 50TB of data.",
+      "visual_direction": "High impact visual representing PBS station learned “important lessons” after losing access to 50TB of data, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "station",
+    "learned",
+    "important",
+    "lessons",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "PBS station learned “important lessons” after losing access to 50TB of data | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
