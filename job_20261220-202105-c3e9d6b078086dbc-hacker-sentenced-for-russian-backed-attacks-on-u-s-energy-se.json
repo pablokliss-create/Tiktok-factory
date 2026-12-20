@@ -1,0 +1,67 @@
+{
+  "id": "20261220-202105-c3e9d6b078086dbc",
+  "status": "ready_for_production",
+  "created_at": "2026-12-20T20:21:05.481061+00:00",
+  "published_at": "2026-12-20T15:26:44+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "NOW",
+  "category": "seguranca_internet",
+  "topic": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Hacker sentenced for Russian-backed attacks on U.S. energy sector.",
+  "angle": "Curiosidade e impacto de Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Hacker sentenced for Russian-backed attacks on U.S. energy sector. De acordo com relatórios publicados pela BleepingComputer, os novos dados confirmam: A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Hacker sentenced for Russian-backed attacks on U.S. energy sector.",
+      "visual_direction": "High impact visual representing Hacker sentenced for Russian-backed attacks on U.S. energy sector, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities i",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Hacker",
+    "sentenced",
+    "Russian",
+    "backed",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Hacker sentenced for Russian-backed attacks on U.S. energy sector | Fatos verificados via BleepingComputer",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    }
+  ],
+  "source": "BleepingComputer",
+  "source_url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

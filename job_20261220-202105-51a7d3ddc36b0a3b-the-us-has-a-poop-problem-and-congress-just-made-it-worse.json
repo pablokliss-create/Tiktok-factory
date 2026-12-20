@@ -1,0 +1,67 @@
+{
+  "id": "20261220-202105-51a7d3ddc36b0a3b",
+  "status": "ready_for_production",
+  "created_at": "2026-12-20T20:21:05.481061+00:00",
+  "published_at": "2026-12-20T11:30:00+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "WHY",
+  "category": "seguranca_internet",
+  "topic": "The US Has a Poop Problem, and Congress Just Made It Worse",
+  "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre The US Has a Poop Problem, and Congress Just Made It Worse?",
+  "angle": "Curiosidade e impacto de The US Has a Poop Problem, and Congress Just Made It Worse",
+  "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre The US Has a Poop Problem, and Congress Just Made It Worse? A explicação técnica revelada pela Wired é fascinante: BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre The US Has a Poop Problem, and Congress Just Made It Worse?",
+      "visual_direction": "High impact visual representing The US Has a Poop Problem, and Congress Just Made It Worse, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Poop",
+    "Problem",
+    "Congress",
+    "Just",
+    "seguranca_internet",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "The US Has a Poop Problem, and Congress Just Made It Worse | Fatos verificados via Wired",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#seguranca_internet",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
+    }
+  ],
+  "source": "Wired",
+  "source_url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
