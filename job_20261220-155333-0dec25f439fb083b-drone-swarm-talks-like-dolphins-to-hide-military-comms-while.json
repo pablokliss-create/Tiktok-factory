@@ -1,0 +1,67 @@
+{
+  "id": "20261220-155333-0dec25f439fb083b",
+  "status": "ready_for_production",
+  "created_at": "2026-12-20T15:53:33.953262+00:00",
+  "published_at": "2026-12-18T17:59:32+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Drone swarm talks like dolphins to hide military comms while hunting subs.",
+  "angle": "Curiosidade e impacto de Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Drone swarm talks like dolphins to hide military comms while hunting subs. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: Europe buys Greyshark drones to guard subsea Internet cables, map naval mines. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Drone swarm talks like dolphins to hide military comms while hunting subs.",
+      "visual_direction": "High impact visual representing Drone swarm talks like dolphins to hide military comms while hunting subs, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Drone",
+    "swarm",
+    "talks",
+    "like",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Drone swarm talks like dolphins to hide military comms while hunting subs | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

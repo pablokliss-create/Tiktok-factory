@@ -1,0 +1,67 @@
+{
+  "id": "20261220-155333-aaf2693552dd7a96",
+  "status": "ready_for_production",
+  "created_at": "2026-12-20T15:53:33.953262+00:00",
+  "published_at": "2026-12-18T18:41:54+00:00",
+  "language": "pt-BR",
+  "score": 75,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+  "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Dozens of ICE critics may be unmasked as judge declines to block data demands.",
+  "angle": "Curiosidade e impacto de Dozens of ICE critics may be unmasked as judge declines to block data demands",
+  "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Dozens of ICE critics may be unmasked as judge declines to block data demands. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: DHS will get names of anonymous ICE critics but can’t look until a judge okays it. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Dozens of ICE critics may be unmasked as judge declines to block data demands.",
+      "visual_direction": "High impact visual representing Dozens of ICE critics may be unmasked as judge declines to block data demands, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Dozens",
+    "critics",
+    "unmasked",
+    "judge",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Dozens of ICE critics may be unmasked as judge declines to block data demands | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
