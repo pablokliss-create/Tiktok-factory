@@ -1,0 +1,67 @@
+{
+  "id": "20261221-195846-5d6569ec99a4681c",
+  "status": "ready_for_production",
+  "created_at": "2026-12-21T19:58:46.415104+00:00",
+  "published_at": "2026-12-21T16:00:33+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "topic": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+  "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe.",
+  "angle": "Curiosidade e impacto de Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+  "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe. De acordo com relatórios publicados pela Ars Technica, os novos dados confirmam: 600 kW fast-charging, axial flux motors, active aero, and F1 battery tech. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe.",
+      "visual_direction": "High impact visual representing Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "Divisive",
+    "styling",
+    "divine",
+    "dynamics",
+    "curiosidades_tech",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe | Fatos verificados via Ars Technica",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#curiosidades_tech",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/"
+    }
+  ],
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

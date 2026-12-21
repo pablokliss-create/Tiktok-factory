@@ -1,0 +1,67 @@
+{
+  "id": "20261221-195846-5910b79419366fcc",
+  "status": "ready_for_production",
+  "created_at": "2026-12-21T19:58:46.415104+00:00",
+  "published_at": "2026-12-21T15:00:28+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+  "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior.",
+  "angle": "Curiosidade e impacto de NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+  "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior.",
+      "visual_direction": "High impact visual representing NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Hubble",
+    "Data",
+    "Helps",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

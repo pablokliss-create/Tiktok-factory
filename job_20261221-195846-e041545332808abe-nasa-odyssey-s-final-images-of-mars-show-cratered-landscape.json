@@ -1,0 +1,67 @@
+{
+  "id": "20261221-195846-e041545332808abe",
+  "status": "ready_for_production",
+  "created_at": "2026-12-21T19:58:46.415104+00:00",
+  "published_at": "2026-12-21T16:36:57+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "WHY",
+  "category": "espaco",
+  "topic": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+  "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+  "hook": "Você já se perguntou por que todo mundo está comentando sobre NASA Odyssey’s Final Images of Mars Show Cratered Landscape?",
+  "angle": "Curiosidade e impacto de NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+  "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of [&#8230;].",
+  "script": "Você já se perguntou por que todo mundo está comentando sobre NASA Odyssey’s Final Images of Mars Show Cratered Landscape? A explicação técnica revelada pela NASA News é fascinante: For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of [&#8230;]. O detalhe crucial é o impacto real que essa descoberta causa na infraestrutura que usamos todos os dias. Você acha que isso vai transformar o setor nos próximos meses?",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Você já se perguntou por que todo mundo está comentando sobre NASA Odyssey’s Final Images of Mars Show Cratered Landscape?",
+      "visual_direction": "High impact visual representing NASA Odyssey’s Final Images of Mars Show Cratered Landscape, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when lookin",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Odyssey",
+    "Final",
+    "Images",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
