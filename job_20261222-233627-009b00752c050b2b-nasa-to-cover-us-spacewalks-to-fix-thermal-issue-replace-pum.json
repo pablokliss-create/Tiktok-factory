@@ -1,0 +1,67 @@
+{
+  "id": "20261222-233627-009b00752c050b2b",
+  "status": "ready_for_production",
+  "created_at": "2026-12-22T23:36:27.743907+00:00",
+  "published_at": "2026-12-22T21:57:06+00:00",
+  "language": "pt-BR",
+  "score": 95,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+  "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module.",
+  "angle": "Curiosidade e impacto de NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+  "summary": "NASA will provide coverage of a series of U. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. The first spacewalk is scheduled to begin at 7 a.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: NASA will provide coverage of a series of U. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. The first spacewalk is scheduled to begin at 7 a. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module.",
+      "visual_direction": "High impact visual representing NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "NASA will provide coverage of a series of U. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate tempera",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Cover",
+    "Spacewalks",
+    "Thermal",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

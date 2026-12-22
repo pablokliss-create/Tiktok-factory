@@ -1,0 +1,67 @@
+{
+  "id": "20261222-233627-c6918ee74289527d",
+  "status": "ready_for_production",
+  "created_at": "2026-12-22T23:36:27.743907+00:00",
+  "published_at": "2026-12-22T10:00:00+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "ia",
+  "topic": "AI in science: 5 existential questions, answered",
+  "title": "AI in science: 5 existential questions, answered",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: AI in science: 5 existential questions, answered.",
+  "angle": "Curiosidade e impacto de AI in science: 5 existential questions, answered",
+  "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;.",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: AI in science: 5 existential questions, answered. De acordo com relatórios publicados pela MIT Technology Review, os novos dados confirmam: The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: AI in science: 5 existential questions, answered.",
+      "visual_direction": "High impact visual representing AI in science: 5 existential questions, answered, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an A",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "science",
+    "existential",
+    "questions",
+    "answered",
+    "ia",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "AI in science: 5 existential questions, answered | Fatos verificados via MIT Technology Review",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#ia",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    }
+  ],
+  "source": "MIT Technology Review",
+  "source_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}

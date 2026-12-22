@@ -1,0 +1,67 @@
+{
+  "id": "20261222-233627-ef39690216aafb23",
+  "status": "ready_for_production",
+  "created_at": "2026-12-22T23:36:27.743907+00:00",
+  "published_at": "2026-12-22T20:29:55+00:00",
+  "language": "pt-BR",
+  "score": 100,
+  "format": "NOW",
+  "category": "espaco",
+  "topic": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+  "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+  "hook": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Golden Age: Historic 2026, From Moon to Mars.",
+  "angle": "Curiosidade e impacto de NASA’s Golden Age: Historic 2026, From Moon to Mars",
+  "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;].",
+  "script": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Golden Age: Historic 2026, From Moon to Mars. De acordo com relatórios publicados pela NASA News, os novos dados confirmam: 2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]. Isso muda completamente o cenário porque abre portas para aplicações que antes pareciam distantes. Acompanhe o canal para as próximas atualizações desta história.",
+  "scene_plan": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "voice_line": "Isso acabou de acontecer na ciência e tecnologia: NASA’s Golden Age: Historic 2026, From Moon to Mars.",
+      "visual_direction": "High impact visual representing NASA’s Golden Age: Historic 2026, From Moon to Mars, cinematic lighting."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 18,
+      "voice_line": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just ",
+      "visual_direction": "Technical details, schematics, motion graphics or real-world footage."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 12,
+      "voice_line": "O ponto central é o impacto prático dessa revelação para o futuro imediato.",
+      "visual_direction": "Modern futuristic environment, dynamic transitions."
+    }
+  ],
+  "visual_keywords": [
+    "NASA",
+    "Golden",
+    "Historic",
+    "2026",
+    "espaco",
+    "technology",
+    "futuristic"
+  ],
+  "caption": "NASA’s Golden Age: Historic 2026, From Moon to Mars | Fatos verificados via NASA News",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#ciencia",
+    "#espaco",
+    "#fatosreais"
+  ],
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    }
+  ],
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45
+  }
+}
