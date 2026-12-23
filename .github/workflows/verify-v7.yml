@@ -1,0 +1,63 @@
+name: Verificação isolada do TikTok Factory V7
+on:
+  push:
+    branches: ["qa/v7-92c1092"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 92c1092f3702ba933bef0ea84e391676339e717f
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes e reprodução de 22 de dezembro
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B tests/replay.py "$RUNNER_TEMP/replay"
+      - name: Coleta real em cópia descartável
+        run: |
+          python -B - <<'PY'
+          import json
+          from pathlib import Path
+          import research as r
+          root = Path.cwd()
+          initial = {p for p in root.glob("job_[0-9]*.json")}
+          before = json.loads(Path("seen.json").read_text())
+          original = r.fetch
+          reports = []
+          def observe(url):
+              data = original(url)
+              items = r.parse_feed(data, {})
+              reports.append(len(items))
+              return data
+          r.fetch = observe
+          created = r.main()
+          after = json.loads(Path("seen.json").read_text())
+          print("Feeds lidos:", len(reports), "Itens por feed:", reports)
+          print("Histórico anterior:", len(before), "Histórico final:", len(after))
+          print("Novas pautas em ambiente descartável:", len(created))
+          assert sum(reports) > 0, "Nenhum item recebido dos feeds"
+          assert before.items() <= after.items()
+          assert len(created) <= 4
+          assert set(created) == set(root.glob("job_[0-9]*.json")) - initial
+          urls = set()
+          for path in created:
+              job = json.loads(path.read_text())
+              assert job["status"] == "pending_editorial" and job["production"]["version"] == "7.0"
+              assert job["production"]["publishing_status"] == "disabled_by_default"
+              assert job["sources"] and all(r.title_id(row["title"]) in after for row in job["source_material"])
+              for source in job["sources"]:
+                  key = r.canonical_url(source["url"])
+                  assert key and key not in urls
+                  urls.add(key)
+          PY
+          git add -- 'job_[0-9]*.json' seen.json
+          git diff --cached --shortstat
