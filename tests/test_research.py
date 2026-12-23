@@ -209,6 +209,29 @@ class Batch(unittest.TestCase):
         other = dict(as_item(LATE[2]), published_at=NOW + timedelta(days=5))
         self.assertFalse(r.same_event(as_item(LATE[0]), other))
 
+    def test_real_techcrunch_consciousness_is_not_mit_robot_adam(self):
+        tc = read(FIX / "techcrunch_2312.json")
+        self.assertEqual(r.title_id(tc["title"]), "7a52bbcb2e881fa2")
+        self.assertFalse(r.same_event(as_item(LATE[3]), as_item(tc)))
+        path, = replay(self.root, [LATE[3]])
+        before = path.read_bytes()
+        self.assertEqual(len(replay(self.root, [tc], NOW + timedelta(hours=18))), 1)
+        self.assertEqual(before, path.read_bytes())
+
+    def test_same_generic_questions_and_boilerplate_do_not_merge(self):
+        tc = read(FIX / "techcrunch_2312.json")
+        desc = "It is not a new research report about science. Researchers ask questions."
+        a = as_item(dict(tc, description=desc))
+        b = as_item(dict(LATE[3], description=desc))
+        self.assertFalse(r.same_event(a, b))
+
+    def test_full_day_does_not_mark_unrelated_news_as_seen(self):
+        tc = read(FIX / "techcrunch_2312.json")
+        paths = replay(self.root, LATE)
+        before = [p.read_bytes() for p in paths] + [self.seen.read_bytes()]
+        self.assertFalse(replay(self.root, [tc]))
+        self.assertEqual(before, [p.read_bytes() for p in paths] + [self.seen.read_bytes()])
+
     def test_generic_paraphrases(self):
         a = dict(LATE[0], title="Falcon rocket launch delayed by strong winds", description="")
         b = dict(LATE[2], title="Strong winds delay Falcon rocket launch", description="")

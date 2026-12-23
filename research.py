@@ -257,7 +257,11 @@ _STOP = set("""
     em de do das dos da no na nos nas os as um uma e para que por com sobre
     nasa space espaco news noticia says announces announced sets cover coverage
     anuncia revela today will after this first more has have due into
-    their during what year
+    their during what year it not or but about also can could they them there
+    our out up just than which such had does were did when who
+    these those you your we before all any very still now
+    foi tem sua seu seus suas como entre mais pode nao ele ela eles elas
+    onde isto essa esse tambem ou mas
 """.split())
 _ALIASES = {
     "spacewalk": "spacewalks eva evas",
@@ -335,8 +339,12 @@ def same_event(a, b):
         return True
     # Permit heavily rewritten titles only with corroboration from the summaries.
     context = (left | terms(a["description"])) & (right | terms(b["description"]))
-    concrete = shared - {"failure", "ai", "iss", "moon", "mars"} - _ACTIONS
-    return bool(concrete and len(context) >= 4 and context - shared
+    # A generic topic plus a generic editorial noun is not an event anchor.
+    broad = {"failure", "ai", "iss", "moon", "mars", "question", "questions",
+             "answers", "answered", "perguntas", "respostas", "report", "reports",
+             "study", "research", "science", "technology", "new", "data"}
+    concrete = shared - broad - _ACTIONS
+    return bool(concrete and len(context) >= 4 and (context - shared) - (broad - {"iss", "moon", "mars"})
                 and len(shared) / min(len(left), len(right)) >= .40)
 
 
