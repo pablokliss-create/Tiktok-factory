@@ -1,0 +1,57 @@
+[
+  {
+    "id": "20261222-233627-009b00752c050b2b",
+    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "description": "NASA will provide coverage of a series of U. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. The first spacewalk is scheduled to begin at 7 a.",
+    "source": "NASA News",
+    "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "category": "espaco",
+    "published_at": "2026-12-22T21:57:06+00:00",
+    "created_at": "2026-12-22T23:36:27.743907+00:00",
+    "score": 95
+  },
+  {
+    "id": "20261222-233627-3f7a421e2767c2b3",
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a. 28, to begin the multi-hour, approximately 4-mile [&#8230;].",
+    "source": "NASA News",
+    "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "category": "espaco",
+    "published_at": "2026-12-22T22:28:49+00:00",
+    "created_at": "2026-12-22T23:36:27.743907+00:00",
+    "score": 95
+  },
+  {
+    "id": "20261222-233627-a70f538ca7e7d823",
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "source": "Ars Technica",
+    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "category": "curiosidades_tech",
+    "published_at": "2026-12-22T23:14:44+00:00",
+    "created_at": "2026-12-22T23:36:27.743907+00:00",
+    "score": 95
+  },
+  {
+    "id": "20261222-233627-c6918ee74289527d",
+    "title": "AI in science: 5 existential questions, answered",
+    "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;.",
+    "source": "MIT Technology Review",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "category": "ia",
+    "published_at": "2026-12-22T10:00:00+00:00",
+    "created_at": "2026-12-22T23:36:27.743907+00:00",
+    "score": 90
+  },
+  {
+    "id": "20261222-233627-ef39690216aafb23",
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;].",
+    "source": "NASA News",
+    "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "category": "espaco",
+    "published_at": "2026-12-22T20:29:55+00:00",
+    "created_at": "2026-12-22T23:36:27.743907+00:00",
+    "score": 100
+  }
+]

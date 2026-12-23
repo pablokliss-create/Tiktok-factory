@@ -1,0 +1,57 @@
+[
+  {
+    "id": "20261208-000555-0b05e9544dcb1f67",
+    "title": "NASA’s Roman Space Telescope First Images Revealed",
+    "description": "NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in [&#8230;].",
+    "source": "NASA News",
+    "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+    "category": "espaco",
+    "published_at": "2026-12-07T23:12:16+00:00",
+    "created_at": "2026-12-08T00:05:55.600620+00:00",
+    "score": 100
+  },
+  {
+    "id": "20261208-000555-14c2da55c131d7a9",
+    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "description": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+    "source": "NASA News",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "category": "espaco",
+    "published_at": "2026-12-07T20:31:11+00:00",
+    "created_at": "2026-12-08T00:05:55.600620+00:00",
+    "score": 105
+  },
+  {
+    "id": "20261208-000555-16324449203be7ec",
+    "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+    "description": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+    "source": "NASA News",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "category": "espaco",
+    "published_at": "2026-12-07T20:30:27+00:00",
+    "created_at": "2026-12-08T00:05:55.600620+00:00",
+    "score": 100
+  },
+  {
+    "id": "20261208-000555-50e5226906cbf3b5",
+    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco.",
+    "source": "NASA News",
+    "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "category": "espaco",
+    "published_at": "2026-12-07T20:37:09+00:00",
+    "created_at": "2026-12-08T00:05:55.600620+00:00",
+    "score": 100
+  },
+  {
+    "id": "20261208-000555-72174195f183f8f4",
+    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+    "source": "NASA News",
+    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "category": "espaco",
+    "published_at": "2026-12-07T20:36:13+00:00",
+    "created_at": "2026-12-08T00:05:55.600620+00:00",
+    "score": 100
+  }
+]

@@ -1,0 +1,460 @@
+{
+  "009b00752c050b2b": {
+    "title": "Por que o reparo da estação espacial exige uma saída?",
+    "angle": "O caminho do calor na estação espacial",
+    "summary": "Uma falha afetou um dos dois circuitos externos de refrigeração da estação espacial.",
+    "caption": "Por que a NASA planejou uma série de caminhadas espaciais para trocar uma bomba?",
+    "hashtags": [
+      "#ciencia",
+      "#curiosidades",
+      "#espaco"
+    ],
+    "visual_keywords": [
+      "estação espacial",
+      "circuito de refrigeração",
+      "bomba da estação"
+    ],
+    "facts": [
+      {
+        "id": "1",
+        "text": "Há dois circuitos externos.",
+        "support": "two external cooling loops"
+      },
+      {
+        "id": "2",
+        "text": "Um dos circuitos parou de forma inesperada.",
+        "support": "shutdown unexpectedly"
+      },
+      {
+        "id": "3",
+        "text": "A NASA planejou a troca de um módulo de bomba.",
+        "support": "Replace Pump Module"
+      },
+      {
+        "id": "4",
+        "text": "A Ars Technica descreveu as saídas como emergenciais.",
+        "support": "emergency spacewalks"
+      },
+      {
+        "id": "5",
+        "text": "Os circuitos ajudam a regular a temperatura.",
+        "support": "help regulate temperatures"
+      },
+      {
+        "id": "6",
+        "text": "A meta das saídas é recuperar o funcionamento.",
+        "support": "spacewalks to restore functionality"
+      }
+    ],
+    "scene_plan": [
+      {
+        "voice_line": "Por que sair da estação espacial para trocar uma bomba?",
+        "visual_direction": "Na maquete isométrica diurna, a câmera se aproxima de uma bomba do lado de fora da estação.",
+        "on_screen_text": "Uma bomba no espaço",
+        "fact_ids": [
+          "3",
+          "6"
+        ]
+      },
+      {
+        "voice_line": "Olhe de perto a parte de fora da Estação Espacial Internacional.",
+        "visual_direction": "Na maquete isométrica diurna, a estação gira até revelar a estrutura externa.",
+        "on_screen_text": "Por fora da estação",
+        "fact_ids": [
+          "1"
+        ]
+      },
+      {
+        "voice_line": "Essas duas linhas representam os circuitos externos de refrigeração.",
+        "visual_direction": "Na maquete isométrica diurna, duas linhas azuis percorrem trajetos separados na estrutura.",
+        "on_screen_text": "Dois circuitos externos",
+        "fact_ids": [
+          "1"
+        ]
+      },
+      {
+        "voice_line": "Os dois ajudam a controlar a temperatura a bordo.",
+        "visual_direction": "Na maquete isométrica diurna, setas de calor avançam até os circuitos e o termômetro ao lado.",
+        "on_screen_text": "Controle da temperatura",
+        "fact_ids": [
+          "1",
+          "5"
+        ]
+      },
+      {
+        "voice_line": "Só que um deles parou de funcionar de repente.",
+        "visual_direction": "Na maquete isométrica diurna, as setas de um dos trajetos param e a linha fica cinza.",
+        "on_screen_text": "Um circuito parou",
+        "fact_ids": [
+          "2"
+        ]
+      },
+      {
+        "voice_line": "O site Ars Technica descreveu as saídas como uma medida de emergência.",
+        "visual_direction": "Na maquete isométrica diurna, o trajeto cinza pisca enquanto aparece o contorno de uma saída.",
+        "on_screen_text": "Saídas de emergência",
+        "fact_ids": [
+          "4"
+        ]
+      },
+      {
+        "voice_line": "No plano da NASA, os astronautas vão substituir o módulo da bomba.",
+        "visual_direction": "Na maquete isométrica diurna, um astronauta se aproxima da peça e o módulo se separa em vista explodida.",
+        "on_screen_text": "A troca planejada",
+        "fact_ids": [
+          "3"
+        ]
+      },
+      {
+        "voice_line": "É por isso que o conserto prevê várias caminhadas do lado de fora.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera se afasta e mostra a distância entre a saída e o módulo.",
+        "on_screen_text": "Reparo do lado de fora",
+        "fact_ids": [
+          "1",
+          "6"
+        ]
+      }
+    ]
+  },
+  "3f7a421e2767c2b3": {
+    "title": "Por que levar o foguete da Artemis III até a plataforma?",
+    "angle": "A preparação para o teste de abastecimento",
+    "summary": "A NASA prepara o deslocamento do foguete até a plataforma para um teste de abastecimento.",
+    "caption": "O foguete vai até a plataforma de lançamento. O que a equipe pretende testar ali?",
+    "hashtags": [
+      "#ciencia",
+      "#curiosidades",
+      "#espaco"
+    ],
+    "visual_keywords": [
+      "foguete da missão",
+      "plataforma de lançamento",
+      "teste de abastecimento"
+    ],
+    "facts": [
+      {
+        "id": "1",
+        "text": "O deslocamento faz parte da preparação da Artemis III.",
+        "support": "Artemis III mission"
+      },
+      {
+        "id": "2",
+        "text": "A plataforma de destino é a 39B.",
+        "support": "rolls to Launch Pad 39B"
+      },
+      {
+        "id": "3",
+        "text": "O plano é testar o abastecimento.",
+        "support": "tanking test"
+      },
+      {
+        "id": "4",
+        "text": "A operação ocorre na Flórida.",
+        "support": "Kennedy Space Center in Florida"
+      },
+      {
+        "id": "5",
+        "text": "O deslocamento previsto leva horas.",
+        "support": "multi-hour, approximately 4-mile"
+      },
+      {
+        "id": "6",
+        "text": "O foguete é o SLS.",
+        "support": "SLS"
+      }
+    ],
+    "scene_plan": [
+      {
+        "voice_line": "Foguete na plataforma significa que a decolagem está perto?",
+        "visual_direction": "Na maquete isométrica diurna, a câmera se aproxima da torre com a base do foguete em destaque.",
+        "on_screen_text": "Já vai decolar?",
+        "fact_ids": [
+          "2",
+          "3"
+        ]
+      },
+      {
+        "voice_line": "Veja o trajeto que a NASA planejou para a missão Artemis Três.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera sobe e revela o caminho até a torre.",
+        "on_screen_text": "Preparação para a missão",
+        "fact_ids": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "voice_line": "A operação acontece no Centro Espacial Kennedy, na Flórida.",
+        "visual_direction": "Na maquete isométrica diurna, um mapa da Flórida destaca o complexo e mostra o início do caminho.",
+        "on_screen_text": "Na Flórida",
+        "fact_ids": [
+          "4"
+        ]
+      },
+      {
+        "voice_line": "É por ali que o foguete chamado SLS vai passar.",
+        "visual_direction": "Na maquete isométrica diurna, o foguete se desloca sobre uma linha pontilhada rumo à plataforma.",
+        "on_screen_text": "O caminho do foguete",
+        "fact_ids": [
+          "2",
+          "6"
+        ]
+      },
+      {
+        "voice_line": "A viagem por terra deve levar várias horas, segundo a agência.",
+        "visual_direction": "Na maquete isométrica diurna, os ponteiros de um relógio giram enquanto o foguete avança devagar.",
+        "on_screen_text": "Horas de viagem",
+        "fact_ids": [
+          "5"
+        ]
+      },
+      {
+        "voice_line": "O destino é a plataforma de lançamento trinta e nove B.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera gira e mostra o foguete chegando à torre.",
+        "on_screen_text": "Plataforma de lançamento 39B",
+        "fact_ids": [
+          "2"
+        ]
+      },
+      {
+        "voice_line": "Mas repare no que a equipe quer fazer quando chegar lá.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera se aproxima da lateral dos tanques junto à torre.",
+        "on_screen_text": "O que vão testar?",
+        "fact_ids": [
+          "3"
+        ]
+      },
+      {
+        "voice_line": "A próxima etapa é testar o abastecimento. A decolagem fica para depois.",
+        "visual_direction": "Na maquete isométrica diurna, um corte lateral mostra os tanques e setas indicam o abastecimento planejado.",
+        "on_screen_text": "Teste de abastecimento",
+        "fact_ids": [
+          "3"
+        ]
+      }
+    ]
+  },
+  "c6918ee74289527d": {
+    "title": "Adam, o robô que estudou a genética de leveduras",
+    "angle": "Como a inteligência artificial chegou à bancada de pesquisa",
+    "summary": "Adam combinava braços mecânicos, centrífuga e inteligência artificial para estudar leveduras.",
+    "caption": "Três braços e uma centrífuga. Conheça o robô que recebeu uma pergunta de genética.",
+    "hashtags": [
+      "#ciencia",
+      "#curiosidades",
+      "#tecnologia"
+    ],
+    "visual_keywords": [
+      "robô de laboratório",
+      "braços na bancada",
+      "genética de leveduras"
+    ],
+    "facts": [
+      {
+        "id": "1",
+        "text": "Adam foi projetado para conduzir pesquisas de forma autônoma.",
+        "support": "scientific research all on its own"
+      },
+      {
+        "id": "2",
+        "text": "O robô tinha três braços e uma centrífuga.",
+        "support": "three mechanical arms, a centrifuge"
+      },
+      {
+        "id": "3",
+        "text": "A inteligência artificial usava informações científicas.",
+        "support": "AI brain loaded with scientific facts"
+      },
+      {
+        "id": "4",
+        "text": "O tema era a genética das leveduras.",
+        "support": "yeast genetics"
+      },
+      {
+        "id": "5",
+        "text": "O nome era Adam.",
+        "support": "called Adam"
+      }
+    ],
+    "scene_plan": [
+      {
+        "voice_line": "Como um robô de três braços faz pesquisa científica?",
+        "visual_direction": "Na maquete isométrica diurna, três braços mecânicos se abrem sobre uma bancada com tubos.",
+        "on_screen_text": "Três braços na bancada",
+        "fact_ids": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "voice_line": "O nome dele era Adam. E ele parecia um laboratório inteiro.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera gira e mostra a bancada completa com seus instrumentos.",
+        "on_screen_text": "Um laboratório em miniatura",
+        "fact_ids": [
+          "2",
+          "5"
+        ]
+      },
+      {
+        "voice_line": "Repare nos três braços mecânicos que faziam parte do robô.",
+        "visual_direction": "Na maquete isométrica diurna, os braços se movem em sequência sobre os suportes dos tubos.",
+        "on_screen_text": "Os braços mecânicos",
+        "fact_ids": [
+          "2"
+        ]
+      },
+      {
+        "voice_line": "Entre os instrumentos, havia até uma centrífuga para girar as amostras.",
+        "visual_direction": "Na maquete isométrica diurna, um corte na tampa revela os tubos girando ao redor de um eixo.",
+        "on_screen_text": "Uma centrífuga",
+        "fact_ids": [
+          "2"
+        ]
+      },
+      {
+        "voice_line": "E onde entrava a inteligência artificial nessa história?",
+        "visual_direction": "Na maquete isométrica diurna, a câmera segue um fio da bancada até um bloco eletrônico.",
+        "on_screen_text": "E a inteligência artificial?",
+        "fact_ids": [
+          "3"
+        ]
+      },
+      {
+        "voice_line": "Ela reunia informações científicas que o robô podia usar na pesquisa.",
+        "visual_direction": "Na maquete isométrica diurna, pequenas fichas de dados se conectam ao bloco eletrônico.",
+        "on_screen_text": "Dados para a pesquisa",
+        "fact_ids": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "voice_line": "Uma das tarefas de Adam foi investigar a genética das leveduras.",
+        "visual_direction": "Na maquete isométrica diurna, uma lente amplia as células de levedura ao lado dos tubos.",
+        "on_screen_text": "Genética das leveduras",
+        "fact_ids": [
+          "4",
+          "5"
+        ]
+      },
+      {
+        "voice_line": "A ideia era juntar conhecimento e instrumentos para o robô pesquisar por conta própria.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera se afasta e linhas conectam os instrumentos ao bloco de dados.",
+        "on_screen_text": "Pesquisa por conta própria",
+        "fact_ids": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "ef39690216aafb23": {
+    "title": "A volta à Lua e os planos da NASA para uma base",
+    "angle": "Como separar uma viagem realizada de um plano para o futuro",
+    "summary": "Em sua retrospectiva de 2026, a NASA destacou a viagem da Artemis II e os planos de uma base lunar.",
+    "caption": "O que já aconteceu na Lua e o que ainda está no papel?",
+    "hashtags": [
+      "#ciencia",
+      "#curiosidades",
+      "#espaco"
+    ],
+    "visual_keywords": [
+      "viagem ao redor da Lua",
+      "planos da base lunar",
+      "retorno à Terra"
+    ],
+    "facts": [
+      {
+        "id": "1",
+        "text": "A tripulação contornou a Lua.",
+        "support": "astronauts around the Moon"
+      },
+      {
+        "id": "2",
+        "text": "O intervalo superou cinquenta anos.",
+        "support": "more than 50 years"
+      },
+      {
+        "id": "3",
+        "text": "A tripulação da missão voltou em segurança.",
+        "support": "home safely during the Artemis II mission"
+      },
+      {
+        "id": "4",
+        "text": "A base foi anunciada como plano.",
+        "support": "plans for building humanity’s first Moon Base"
+      }
+    ],
+    "scene_plan": [
+      {
+        "voice_line": "O que a NASA já fez e o que ainda planeja?",
+        "visual_direction": "Na maquete isométrica diurna, a Lua gira entre um arco de voo e uma planta de construção.",
+        "on_screen_text": "Viagem ou construção?",
+        "fact_ids": [
+          "1",
+          "4"
+        ]
+      },
+      {
+        "voice_line": "Na retrospectiva de dois mil e vinte e seis, a NASA destacou as duas histórias.",
+        "visual_direction": "Na maquete isométrica diurna, duas fichas aparecem ao lado da Lua e da Terra.",
+        "on_screen_text": "O ano da NASA",
+        "fact_ids": [
+          "1",
+          "4"
+        ]
+      },
+      {
+        "voice_line": "A primeira começa a bordo da missão Artemis Dois.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera se aproxima da cápsula ao lado da Terra.",
+        "on_screen_text": "Missão Artemis II",
+        "fact_ids": [
+          "3"
+        ]
+      },
+      {
+        "voice_line": "Siga a linha que sai da Terra e contorna a Lua.",
+        "visual_direction": "Na maquete isométrica diurna, uma linha branca acompanha a cápsula ao redor da Lua.",
+        "on_screen_text": "Ao redor da Lua",
+        "fact_ids": [
+          "1"
+        ]
+      },
+      {
+        "voice_line": "Fazia mais de cinquenta anos que astronautas não percorriam esse caminho.",
+        "visual_direction": "Na maquete isométrica diurna, uma linha do tempo se abre por baixo do arco de voo.",
+        "on_screen_text": "Mais de cinquenta anos",
+        "fact_ids": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "voice_line": "Depois da volta, a tripulação retornou em segurança à Terra.",
+        "visual_direction": "Na maquete isométrica diurna, a cápsula retorna ao globo azul e o arco se fecha.",
+        "on_screen_text": "De volta à Terra",
+        "fact_ids": [
+          "3"
+        ]
+      },
+      {
+        "voice_line": "Já a base lunar aparece no balanço como um plano anunciado.",
+        "visual_direction": "Na maquete isométrica diurna, a câmera aproxima a superfície lunar e exibe uma planta translúcida.",
+        "on_screen_text": "Um plano para a Lua",
+        "fact_ids": [
+          "4"
+        ]
+      },
+      {
+        "voice_line": "A tripulação já fez a viagem. A construção da base ainda está nos planos.",
+        "visual_direction": "Na maquete isométrica diurna, a imagem se divide entre a rota completa e as linhas do projeto.",
+        "on_screen_text": "Viagem realizada e base planejada",
+        "fact_ids": [
+          "1",
+          "3",
+          "4"
+        ]
+      }
+    ]
+  }
+}

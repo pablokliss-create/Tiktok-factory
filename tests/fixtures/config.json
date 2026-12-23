@@ -1,0 +1,37 @@
+{
+  "channel": {
+    "name": "Curiosidade Tech & Ciência",
+    "language": "pt-BR",
+    "max_queue_items_per_run": 5,
+    "max_age_hours": 168,
+    "ideal_age_hours": 72
+  },
+  "categories": [
+    "ia",
+    "ciencia",
+    "espaco",
+    "robotica",
+    "seguranca_internet",
+    "games_cultura",
+    "curiosidades_tech"
+  ],
+  "negative_patterns": [
+    "\\b\\d+\\s+best\\b",
+    "\\btop\\s+\\d+\\b",
+    "\\breview\\b",
+    "\\bdeals?\\b",
+    "\\bdiscount\\b",
+    "\\bcoupon\\b",
+    "\\bpricing\\b",
+    "\\baffiliate\\b",
+    "\\bmelhores\\s+\\d+\\b",
+    "\\banálise\\s+completa\\b",
+    "\\bvale\\s+a\\s+pena\\b",
+    "futebol",
+    "celebridade",
+    "fofoca",
+    "apostas",
+    "cassino",
+    "horóscopo"
+  ]
+}
