@@ -1,0 +1,48 @@
+{
+  "id": "20261224-172832-fcd11f9db5bdbcd9",
+  "status": "pending_editorial",
+  "created_at": "2026-12-24T17:28:32.046771+00:00",
+  "published_at": "2026-12-23T22:42:08+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "espaco",
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "description": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "source": "NASA News",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "published_at": "2026-12-23T22:42:08+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}

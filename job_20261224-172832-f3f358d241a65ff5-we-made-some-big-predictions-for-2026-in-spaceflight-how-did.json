@@ -1,0 +1,48 @@
+{
+  "id": "20261224-172832-f3f358d241a65ff5",
+  "status": "pending_editorial",
+  "created_at": "2026-12-24T17:28:32.046771+00:00",
+  "published_at": "2026-12-24T12:00:10+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "WHY",
+  "category": "curiosidades_tech",
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "description": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "published_at": "2026-12-24T12:00:10+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}

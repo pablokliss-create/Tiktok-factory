@@ -1,0 +1,48 @@
+{
+  "id": "20261224-172832-6cbe414daf6d03c0",
+  "status": "pending_editorial",
+  "created_at": "2026-12-24T17:28:32.046771+00:00",
+  "published_at": "2026-12-24T15:00:23+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "WHY",
+  "category": "curiosidades_tech",
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "description": "Watching Earth from spacecraft to understand what living planets look like.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "published_at": "2026-12-24T15:00:23+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}
