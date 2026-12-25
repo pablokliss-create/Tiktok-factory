@@ -1,0 +1,48 @@
+{
+  "id": "20261225-172546-d0806bc141ac160b",
+  "status": "pending_editorial",
+  "created_at": "2026-12-25T17:25:46.965763+00:00",
+  "published_at": "2026-12-25T10:00:00+00:00",
+  "language": "pt-BR",
+  "score": 85,
+  "format": "WHY",
+  "category": "seguranca_internet",
+  "source": "Wired",
+  "source_url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+  "sources": [
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "description": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "published_at": "2026-12-25T10:00:00+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}
