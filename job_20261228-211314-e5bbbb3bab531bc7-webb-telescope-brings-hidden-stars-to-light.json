@@ -1,0 +1,48 @@
+{
+  "id": "20261228-211314-e5bbbb3bab531bc7",
+  "status": "pending_editorial",
+  "created_at": "2026-12-28T21:13:14.397491+00:00",
+  "published_at": "2026-12-28T15:13:01+00:00",
+  "language": "pt-BR",
+  "score": 105,
+  "format": "STORY",
+  "category": "espaco",
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million [&#8230;]",
+      "source": "NASA News",
+      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "published_at": "2026-12-28T15:13:01+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}
