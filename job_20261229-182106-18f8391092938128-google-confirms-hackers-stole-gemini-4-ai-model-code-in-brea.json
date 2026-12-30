@@ -13,6 +13,10 @@
     {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     }
   ],
   "source_material": [
@@ -22,6 +26,13 @@
       "source": "BleepingComputer",
       "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "published_at": "2026-12-29T15:00:16+00:00"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_at": "2026-12-30T14:28:47+00:00"
     }
   ],
   "production": {

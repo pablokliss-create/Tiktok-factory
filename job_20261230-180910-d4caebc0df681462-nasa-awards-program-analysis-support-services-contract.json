@@ -1,0 +1,48 @@
+{
+  "id": "20261230-180910-d4caebc0df681462",
+  "status": "pending_editorial",
+  "created_at": "2026-12-30T18:09:10.966016+00:00",
+  "published_at": "2026-12-29T21:05:59+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "espaco",
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]",
+      "source": "NASA News",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "published_at": "2026-12-29T21:05:59+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}
