@@ -1,0 +1,48 @@
+{
+  "id": "20261231-181735-8d5b36970df0a78b",
+  "status": "pending_editorial",
+  "created_at": "2026-12-31T18:17:35.660666+00:00",
+  "published_at": "2026-12-31T17:00:05+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "WHY",
+  "category": "espaco",
+  "source": "NASA News",
+  "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "description": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+      "source": "NASA News",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "published_at": "2026-12-31T17:00:05+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}

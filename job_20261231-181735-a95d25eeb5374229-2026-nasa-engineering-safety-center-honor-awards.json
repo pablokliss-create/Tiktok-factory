@@ -1,0 +1,48 @@
+{
+  "id": "20261231-181735-a95d25eeb5374229",
+  "status": "pending_editorial",
+  "created_at": "2026-12-31T18:17:35.660666+00:00",
+  "published_at": "2026-12-30T20:20:27+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "espaco",
+  "source": "NASA News",
+  "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+  "sources": [
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "description": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, [&#8230;]",
+      "source": "NASA News",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "published_at": "2026-12-30T20:20:27+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}

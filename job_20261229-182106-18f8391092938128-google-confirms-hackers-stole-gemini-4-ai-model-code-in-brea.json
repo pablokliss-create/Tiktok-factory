@@ -17,6 +17,10 @@
     {
       "name": "The Verge",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
     }
   ],
   "source_material": [
@@ -33,6 +37,13 @@
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "published_at": "2026-12-30T14:28:47+00:00"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "description": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "published_at": "2026-12-31T16:14:11+00:00"
     }
   ],
   "production": {
