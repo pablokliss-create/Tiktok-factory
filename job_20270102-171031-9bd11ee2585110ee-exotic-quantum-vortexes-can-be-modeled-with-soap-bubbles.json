@@ -1,0 +1,48 @@
+{
+  "id": "20270102-171031-9bd11ee2585110ee",
+  "status": "pending_editorial",
+  "created_at": "2027-01-02T17:10:31.999136+00:00",
+  "published_at": "2027-01-01T19:01:50+00:00",
+  "language": "pt-BR",
+  "score": 90,
+  "format": "NOW",
+  "category": "curiosidades_tech",
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+    }
+  ],
+  "source_material": [
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "published_at": "2027-01-01T19:01:50+00:00"
+    }
+  ],
+  "production": {
+    "engine": "MoneyPrinterTurbo",
+    "voice_name": "pt-BR-AntonioNeural",
+    "video_aspect": "9:16",
+    "duration_target_seconds": 45,
+    "fps": 30,
+    "loudness_target_lufs": -14.2,
+    "visual_style": "maquete_isometrica_diurna",
+    "scene_count": 8,
+    "presenter": false,
+    "subtitles": {
+      "enabled": true,
+      "style": "frases_curtas_com_destaque"
+    },
+    "version": "7.0",
+    "adaptive_subtitles": true,
+    "video_concat_mode": "sequential",
+    "video_clip_duration": 6,
+    "video_transition_mode": "none",
+    "publishing_status": "disabled_by_default"
+  }
+}
